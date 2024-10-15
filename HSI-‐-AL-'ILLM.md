@@ -1,3 +1,13 @@
+# HSI - AL 'ILLM
+
+*Halaqah Syumuliyah Islamiyah - Authorized Intelligence Islamic Large Language Model*
+
+Platform Keislaman Multifungsi berbasis Kecerdasan Artifisial dengan Kearifan Islam
+
+<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1935491207&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/ekajogja" title="ekajogja" target="_blank" style="color: #cccccc; text-decoration: none;">ekajogja</a> · <a href="https://soundcloud.com/ekajogja/deepdive-podcast-about-hsi-al-illm" title="Deepdive Podcast about HSI - AL &#x27;ILLM" target="_blank" style="color: #cccccc; text-decoration: none;">Deepdive Podcast about HSI - AL &#x27;ILLM</a></div>
+
+**LESBUMI NU - RMI NU - LBM NU**
+
 ## 1. Ringkasan Eksekutif
 
 ### 1.1. Pengenalan Halaqah Syumuliyah Islamiyah
@@ -17,7 +27,7 @@ Sebagai proyek berskala internasional, Halaqah Syumuliyah Islamiyah akan melibat
 
 ### 1.2. Deskripsi singkat AL 'ILLM sebagai proyek inti
 
-AL 'ILLM (Artificial Intelligence for Islamic Learning and Knowledge Management) adalah proyek inti dari Halaqah Syumuliyah Islamiyah. Sistem AI canggih ini dirancang untuk mengakses, menganalisis, dan menyajikan pengetahuan Islam dari berbagai sumber otoritatif secara komprehensif, kontekstual, dan mudah diakses.
+AL 'ILLM (Authorized Intelligence Islamic Large Language Model) adalah proyek inti dari Halaqah Syumuliyah Islamiyah. Sistem AI canggih ini dirancang untuk mengakses, menganalisis, dan menyajikan pengetahuan Islam dari berbagai sumber otoritatif secara komprehensif, kontekstual, dan mudah diakses.
 
 Fitur utama AL 'ILLM:
 
@@ -517,7 +527,7 @@ Dengan visi, misi, dan nilai-nilai ini, Halaqah Syumuliyah Islamiyah bertekad un
 
 #### 4.1.1. Konsep dasar dan inovasi teknologi
 
-AL 'ILLM (Artificial Intelligence for Islamic Learning and Knowledge Management) adalah sistem kecerdasan buatan komprehensif yang dirancang untuk merevolusi cara akses, analisis, dan diseminasi pengetahuan Islam. Konsep dasarnya meliputi:
+AL 'ILLM (Authorized Intelligence Islamic Large Language Model) adalah sistem kecerdasan buatan komprehensif yang dirancang untuk merevolusi cara akses, analisis, dan diseminasi pengetahuan Islam. Konsep dasarnya meliputi:
 
 1. Integrasi Multidisiplin:
    - Memadukan ilmu komputer, kecerdasan buatan, ilmu agama Islam, linguistik, dan ilmu sosial.
@@ -4030,7 +4040,7 @@ Halaqah Syumuliyah Islamiyah adalah inisiatif revolusioner Nahdlatul Ulama (NU) 
    - Menciptakan ekosistem pengetahuan Islam yang inklusif, adaptif, dan berdaya saing di era digital.
 
 2. **Proyek Inti**:
-   - AL 'ILLM (Artificial Intelligence for Islamic Learning and Knowledge Management) sebagai sistem AI canggih untuk mengakses, menganalisis, dan menyajikan pengetahuan Islam.
+   - AL 'ILLM (Authorized Intelligence Islamic Large Language Model) sebagai sistem AI canggih untuk mengakses, menganalisis, dan menyajikan pengetahuan Islam.
 
 3. **Tujuan Utama**:
    - Pengembangan teknologi AI Islam yang komprehensif.
@@ -4138,7 +4148,7 @@ Dengan dukungan penuh dari seluruh elemen NU dan mitra strategis, Halaqah Syumul
 
 #### A.1. Arsitektur Sistem
 
-AL 'ILLM (Artificial Intelligence for Islamic Learning and Knowledge Management) dirancang dengan arsitektur modular yang memungkinkan fleksibilitas dan skalabilitas. Berikut adalah komponen utama dari arsitektur sistem:
+AL 'ILLM (Authorized Intelligence Islamic Large Language Model) dirancang dengan arsitektur modular yang memungkinkan fleksibilitas dan skalabilitas. Berikut adalah komponen utama dari arsitektur sistem:
 
 1. **Lapisan Data (Data Layer)**:
    - **Corpus Digital Islam**: Database komprehensif teks-teks Islam dari berbagai sumber dan mazhab.
@@ -4329,7 +4339,7 @@ AL 'ILLM menyusun kurikulum belajar yang disesuaikan dengan tingkat pengetahuan,
    - **Solusi**: AL 'ILLM digunakan untuk menyusun kurikulum kursus tafsir yang disesuaikan dengan tingkat pengetahuan pengguna. Sistem ini juga menyediakan konten yang adaptif berdasarkan progress pengguna.
    - **Hasil**: Pengguna mendapatkan pengalaman belajar yang lebih personal dan efektif, dengan peningkatan pemahaman tafsir Al-Qur'an yang signifikan.
 
-### D. Dukungan dan Rekomendasi dari Tokoh 
+### D. Dukungan dan Rekomendasi dari Tokoh
 
 *in progress*
 
@@ -4783,12 +4793,14 @@ ISCS adalah sistem penilaian kredit sosial berbasis AI yang mengintegrasi nilai-
 #### H.1. Tahun 1: Inisiasi dan Pengembangan Awal
 
 **Fokus Utama**:
+
 - Pembentukan tim inti multidisiplin.
 - Pengembangan prototipe konseptual AL 'ILLM.
 - Pengumpulan dan persiapan data Islam primer.
 - Implementasi infrastruktur IT dan data center.
 
 **Aktivitas**:
+
 1. **Bulan 1-3**:
    - Pembentukan tim inti (ahli AI, ulama, linguist, UX designer).
    - Perumusan detailed system requirements dan arsitektur.
@@ -4810,17 +4822,20 @@ ISCS adalah sistem penilaian kredit sosial berbasis AI yang mengintegrasi nilai-
    - User acceptance testing dengan kelompok pengguna terpilih.
 
 **Proyek Turunan**:
+
 - **Islamic Education Platform (IEP)**: Pengembangan MVP.
 - **Zakat and Waqf Management System (ZWMS)**: Pengembangan MVP.
 
 #### H.2. Tahun 2: Peluncuran dan Adopsi Awal
 
 **Fokus Utama**:
+
 - Peluncuran beta AL 'ILLM.
 - Penyempurnaan sistem berdasarkan feedback pengguna.
 - Implementasi proyek turunan pertama.
 
 **Aktivitas**:
+
 1. **Bulan 1-3**:
    - Peluncuran beta AL 'ILLM ke komunitas NU terpilih.
    - Pengumpulan dan analisis feedback pengguna.
@@ -4840,17 +4855,20 @@ ISCS adalah sistem penilaian kredit sosial berbasis AI yang mengintegrasi nilai-
    - Pengembangan Islamic Content Moderation Tool (ICMT).
 
 **Proyek Turunan**:
+
 - **Halal Supply Chain Management System (HSCMS)**: Pengembangan MVP.
 - **Islamic Content Moderation Tool (ICMT)**: Pengembangan MVP.
 
 #### H.3. Tahun 3: Ekspansi Fitur dan Konten
 
 **Fokus Utama**:
+
 - Pengembangan fitur-fitur tambahan AL 'ILLM.
 - Ekspansi basis pengetahuan dan dukungan bahasa.
 - Implementasi proyek turunan lanjutan.
 
 **Aktivitas**:
+
 1. **Bulan 1-3**:
    - Implementasi fitur-fitur tambahan AL 'ILLM (e.g., tafsir AI, analisis hadits).
    - Ekspansi basis pengetahuan dan dukungan bahasa.
@@ -4868,17 +4886,20 @@ ISCS adalah sistem penilaian kredit sosial berbasis AI yang mengintegrasi nilai-
    - Implementasi Halal Product Development Platform (HPDP) di industri produk halal NU.
 
 **Proyek Turunan**:
+
 - **Islamic Financial Risk Management Tool (IFRMT)**: Pengembangan MVP.
 - **Halal Product Development Platform (HPDP)**: Pengembangan MVP.
 
 #### H.4. Tahun 4: Peningkatan Teknologi dan Skalabilitas
 
 **Fokus Utama**:
+
 - Implementasi teknik AI terbaru.
 - Peningkatan skalabilitas infrastruktur.
 - Implementasi proyek turunan lanjutan.
 
 **Aktivitas**:
+
 1. **Bulan 1-3**:
    - Implementasi teknik AI terbaru (e.g., few-shot learning, neuro-symbolic AI).
    - Peningkatan skalabilitas infrastruktur.
@@ -4896,6 +4917,7 @@ ISCS adalah sistem penilaian kredit sosial berbasis AI yang mengintegrasi nilai-
    - Implementasi Islamic Environmental Stewardship Platform (IESP) di komunitas lingkungan NU.
 
 **Proyek Turunan**:
+
 - **Islamic Compliance Audit Tool (ICAT)**: Pengembangan MVP.
 - **Islamic Scholarly Network (ISN)**: Pengembangan MVP.
 - **Islamic Bioethics Decision Support System (IBDSS)**: Pengembangan MVP.
@@ -4904,11 +4926,13 @@ ISCS adalah sistem penilaian kredit sosial berbasis AI yang mengintegrasi nilai-
 #### H.5. Tahun 5: Inovasi Berkelanjutan dan Ekspansi Global
 
 **Fokus Utama**:
+
 - Riset dan pengembangan berkelanjutan dalam AI Islam.
 - Ekspansi global dan adaptasi ke konteks budaya berbeda.
 - Implementasi proyek turunan lanjutan.
 
 **Aktivitas**:
+
 1. **Bulan 1-3**:
    - Riset dan pengembangan berkelanjutan dalam AI Islam.
    - Ekspansi global dan adaptasi ke konteks budaya berbeda.
@@ -4926,6 +4950,7 @@ ISCS adalah sistem penilaian kredit sosial berbasis AI yang mengintegrasi nilai-
    - Implementasi Halal Travel Companion (HTC) di komunitas wisatawan Muslim NU.
 
 **Proyek Turunan**:
+
 - **Islamic Conflict Resolution Assistant (ICRA)**: Pengembangan MVP.
 - **Islamic Digital Governance Framework (IDGF)**: Pengembangan MVP.
 - **Islamic FinTech Ecosystem (IFE)**: Pengembangan MVP.
