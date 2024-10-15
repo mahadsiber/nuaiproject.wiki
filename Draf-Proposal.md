@@ -511,7 +511,7 @@ Halaqah Syumuliyah Islamiyah sejalan dan memperkuat visi dan misi Nahdlatul Ulam
 
 Dengan visi, misi, dan nilai-nilai ini, Halaqah Syumuliyah Islamiyah bertekad untuk menjadi katalis transformasi digital dalam dunia Islam, meneguhkan peran NU sebagai pelopor moderasi dan inovasi Islam di panggung global, serta berkontribusi pada terwujudnya peradaban Islam yang maju, inklusif, dan berkeadilan di era digital.
 
-# 4. Deskripsi Proyek
+## 4. Deskripsi Proyek
 
 ### 4.1. AL 'ILLM (Proyek Inti)
 
@@ -1915,8 +1915,6 @@ Struktur ini memastikan bahwa proyek tidak hanya unggul secara teknis, tetapi ju
 
 ## 8. Model Keberlanjutan dan Keuangan
 
-## 8. Model Keberlanjutan dan Keuangan
-
 ### 8.1. Model Bisnis Keseluruhan
 
 Halaqah Syumuliyah Islamiyah mengadopsi model bisnis hybrid yang menggabungkan elemen non-profit dengan pendekatan komersial berkelanjutan. Tujuannya adalah untuk memastikan keberlanjutan finansial jangka panjang sambil tetap memenuhi misi sosial dan edukasi NU.
@@ -2886,8 +2884,6 @@ Dengan pendekatan komprehensif terhadap manajemen risiko ini, Halaqah Syumuliyah
    - Sharing knowledge dan teknologi dengan negara-negara berkembang Muslim.
 
 Melalui implementasi Halaqah Syumuliyah Islamiyah, NU tidak hanya mentransformasi dirinya sendiri, tetapi juga memberikan kontribusi signifikan terhadap kemajuan umat Islam global, pembangunan ekonomi, dan pencapaian tujuan pembangunan berkelanjutan. Proyek ini memposisikan NU dan Indonesia sebagai pemimpin dalam inovasi teknologi Islam, sambil tetap menjaga nilai-nilai tradisional dan mempromosikan moderasi beragama di era digital.
-
-## 11. Kebutuhan Sumber Daya
 
 ## 11. Kebutuhan Sumber Daya
 
@@ -4338,6 +4334,8 @@ AL 'ILLM menyusun kurikulum belajar yang disesuaikan dengan tingkat pengetahuan,
 *in progress*
 
 ### E. Glossarium Istilah Teknis
+
+*in progress*
 
 ### F. Referensi dan Sumber Daya Tambahan
 
