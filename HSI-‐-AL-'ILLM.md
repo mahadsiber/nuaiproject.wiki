@@ -16,7 +16,7 @@ Halaqah Syumuliyah Islamiyah adalah inisiatif revolusioner Nahdlatul Ulama (NU) 
 
 - Menjembatani kesenjangan antara kearifan tradisional Islam dan kemajuan teknologi modern
 - Memposisikan NU sebagai pemimpin global dalam inovasi teknologi Islam
-- Mengembangkan ekosistem solusi AI yang sepenuhnya mematuhi dan mempromosikan prinsip-prinsip syariah
+- Mengembangkan ekosistem solusi AI yang sepenuhnya mematuhi dan mempromosikan prinsip-prinsip Islam
 
 Sebagai proyek berskala internasional, Halaqah Syumuliyah Islamiyah akan melibatkan:
 
@@ -542,7 +542,7 @@ AL 'ILLM (Authorized Intelligence Islamic Large Language Model) adalah sistem ke
    - Mempertimbangkan variasi interpretasi regional dalam analisis teks.
 
 4. Etika AI Islami:
-   - Mengembangkan framework etika AI yang selaras dengan prinsip-prinsip syariah.
+   - Mengembangkan framework etika AI yang selaras dengan prinsip-prinsip Islam.
    - Memastikan transparansi dan akuntabilitas dalam pengambilan keputusan AI.
 
 5. Inovasi dalam Representasi Pengetahuan:
@@ -686,7 +686,7 @@ Metodologi:
 - Agile Development dengan Sprint 2 mingguan.
 - Continuous Integration/Continuous Deployment (CI/CD).
 - Test-Driven Development (TDD) untuk memastikan kualitas kode.
-- Regular syariah compliance review oleh Dewan Syariah.
+- Regular syariah compliance review oleh Dewan Penasihat.
 - Pendekatan kolaboratif dengan melibatkan komunitas pesantren dan ulama dalam setiap tahap pengembangan.
 
 #### 4.1.5. Integrasi dengan sumber-sumber pengetahuan Islam
@@ -742,7 +742,7 @@ Metodologi:
    - Kolaborasi dengan jaringan global ulama dan institusi Islam terkemuka.
 
 4. Etika AI Islami:
-   - Pengembangan dan implementasi framework etika AI berbasis syariah.
+   - Pengembangan dan implementasi framework etika AI berbasis Islam.
    - Transparansi dalam pengambilan keputusan AI.
 
 5. Personalisasi Mendalam:
@@ -930,14 +930,14 @@ Manfaat:
 #### 4.2.7. Islamic Content Moderation Tool (ICMT)
 
 Deskripsi:
-ICMT adalah alat moderasi konten online berbasis AI yang sesuai dengan prinsip Islam, membantu platform digital menjaga lingkungan online yang sehat dan sesuai syariah.
+ICMT adalah alat moderasi konten online berbasis AI yang sesuai dengan prinsip Islam, membantu platform digital menjaga lingkungan online yang sehat dan sesuai syariat.
 
 Fitur utama:
 
 - Deteksi otomatis konten yang melanggar nilai-nilai Islam.
 - Klasifikasi tema dan topik Islam untuk pengategorian konten.
 - Analisis sentimen terhadap isu-isu keislaman.
-- Sistem rekomendasi konten alternatif yang sesuai syariah.
+- Sistem rekomendasi konten alternatif yang sesuai syariat.
 
 Manfaat:
 
@@ -1210,7 +1210,7 @@ Integrasi ini memaksimalkan nilai dan dampak dari setiap proyek, sambil mencipta
 
 5. Literasi Digital Islam:
    - Kesenjangan antara adopsi teknologi dan pemahaman etika digital Islam.
-   - Kebutuhan akan panduan penggunaan teknologi yang sesuai syariah.
+   - Kebutuhan akan panduan penggunaan teknologi yang sesuai syariat.
 
 6. Personalisasi Pembelajaran:
    - Tren menuju pendidikan yang disesuaikan dengan kebutuhan dan gaya belajar individual.
@@ -1362,16 +1362,16 @@ Integrasi ini memaksimalkan nilai dan dampak dari setiap proyek, sambil mencipta
 6. Faktor Pendorong:
    - Peningkatan literasi digital di negara-negara Muslim.
    - Dukungan pemerintah untuk inisiatif ekonomi digital Islam.
-   - Permintaan akan solusi teknologi yang comply dengan prinsip syariah.
+   - Permintaan akan solusi teknologi yang comply dengan prinsip syariat.
 
 7. Tantangan:
-   - Variasi interpretasi syariah antar negara dan mazhab.
-   - Kebutuhan akan standardisasi dalam AI syariah.
+   - Variasi interpretasi syariat antar negara dan mazhab.
+   - Kebutuhan akan standardisasi dalam AI Islami.
    - Isu privasi dan keamanan data dalam konteks Islam.
 
 8. Peluang Spesifik:
    - Pengembangan AI untuk tafsir Al-Qur'an kontekstual.
-   - Sistem pendukung keputusan syariah berbasis AI untuk industri dan pemerintah.
+   - Sistem pendukung keputusan Islami berbasis AI untuk industri dan pemerintah.
    - Platform pembelajaran Islam personalisasi global.
 
 Analisis pasar dan kebutuhan ini menunjukkan adanya peluang besar dan kebutuhan nyata akan solusi AI berbasis Islam.
@@ -1438,7 +1438,7 @@ Proyek ini berpotensi tidak hanya memenuhi kebutuhan umat Islam akan akses penge
 
 3. Bulan 18: Validasi dan Audit
    - Audit keamanan dan privasi oleh pihak ketiga
-   - Validasi kepatuhan syariah oleh dewan syariah
+   - Validasi kepatuhan syariat oleh dewan penasihat
    - Finalisasi dokumentasi sistem dan user guide
 
 #### 6.1.4. Fase peluncuran dan adopsi awal (6 bulan)
@@ -1474,13 +1474,13 @@ Proyek ini berpotensi tidak hanya memenuhi kebutuhan umat Islam akan akses penge
    - Riset dan pengembangan berkelanjutan dalam AI Islam
    - Ekspansi global dan adaptasi ke konteks budaya berbeda
    - Pengembangan ekosistem developer dan mitra
-   - Kontribusi ke standar AI etis dan syariah global
+   - Kontribusi ke standar AI etis dan Islami global
 
 Milestone Kunci:
 
 - Bulan 6: Prototipe awal AI core selesai
 - Bulan 15: Sistem terintegrasi penuh siap untuk pengujian
-- Bulan 18: Validasi syariah dan keamanan selesai
+- Bulan 18: Validasi syariat dan keamanan selesai
 - Bulan 24: Peluncuran publik penuh
 - Bulan 36: Pencapaian 1 juta pengguna aktif
 
@@ -1490,11 +1490,11 @@ Indikator Kinerja Utama (KPI):
 2. Kepuasan pengguna: Target >4.5/5 dalam survei pengguna
 3. Adopsi: Target 100,000 pengguna aktif dalam 6 bulan pertama setelah peluncuran
 4. Performa sistem: Waktu respons <500ms untuk 99% query
-5. Kepatuhan syariah: 100% fitur tervalidasi oleh dewan syariah
+5. Kepatuhan syariat: 100% fitur tervalidasi oleh dewan penasihat
 6. Kontribusi pengetahuan: >1,000 kontribusi konten terverifikasi per bulan dari komunitas
 7. Dampak edukasi: Peningkatan 30% dalam tes pemahaman Islam pengguna setelah 3 bulan penggunaan
 
-Roadmap ini dirancang untuk memastikan pengembangan AL 'ILLM yang sistematis, dengan fokus pada kualitas, keakuratan, dan kepatuhan syariah.
+Roadmap ini dirancang untuk memastikan pengembangan AL 'ILLM yang sistematis, dengan fokus pada kualitas, keakuratan, dan kepatuhan syariat.
 
 Fleksibilitas dipertahankan untuk mengakomodasi perkembangan teknologi dan feedback pengguna, memastikan AL 'ILLM tetap relevan dan inovatif dalam jangka panjang.
 
@@ -1537,7 +1537,7 @@ Fleksibilitas dipertahankan untuk mengakomodasi perkembangan teknologi dan feedb
 
 4. Fase 4 (Tahun 4-5):
    a. Islamic Compliance Audit Tool (ICAT)
-      - Penting untuk menjaga kepatuhan syariah di berbagai sektor
+      - Penting untuk menjaga kepatuhan syariat di berbagai sektor
       - Pengembangan dimulai setelah IFRMT stabil
       - Target peluncuran: 10 bulan setelah inisiasi
 
@@ -1570,7 +1570,7 @@ Fleksibilitas dipertahankan untuk mengakomodasi perkembangan teknologi dan feedb
 
 5. Dukungan Pemerintah:
    - Kerjasama dengan Kementerian Agama untuk adopsi di lembaga pemerintah
-   - Advokasi untuk insentif penggunaan teknologi syariah
+   - Advokasi untuk insentif penggunaan teknologi Islami
 
 #### 6.2.3. Strategi adopsi dan penerimaan pengguna
 
@@ -1663,7 +1663,7 @@ Fleksibilitas dipertahankan untuk mengakomodasi perkembangan teknologi dan feedb
     - Program joint development untuk aplikasi khusus badan otonom
 
 11. Standardisasi dan Governance:
-    - Pembentukan komite AI Syariah di tingkat PBNU
+    - Pembentukan komite AI Islami di tingkat PBNU
     - Pengembangan standar dan guidelines penggunaan AI dalam struktur NU
 
 12. Change Management:
@@ -1688,7 +1688,7 @@ Komposisi:
 - Perwakilan Syuriah NU (2 orang)
 - Perwakilan Tanfidziyah NU (2 orang)
 - Ahli Teknologi Independen (2 orang)
-- Ahli Syariah Independen (2 orang)
+- Ahli Keislaman Independen (2 orang)
 
 Fungsi:
 
@@ -1714,7 +1714,7 @@ Fungsi:
    - Subdivisi UX/UI dan Pengembangan Frontend
    - Subdivisi Quality Assurance dan Testing
 
-2. Divisi Riset dan Konten Syariah
+2. Divisi Riset dan Konten Islami
    - Subdivisi Fiqh dan Usul Fiqh
    - Subdivisi Tafsir dan Ilmu Al-Qur'an
    - Subdivisi Hadits dan Ilmu Hadits
@@ -1733,7 +1733,7 @@ Fungsi:
    - Subdivisi Pengadaan dan Logistik
 
 5. Divisi Hukum dan Kepatuhan
-   - Subdivisi Kepatuhan Syariah
+   - Subdivisi Kepatuhan Keislaman
    - Subdivisi Hukum dan Regulasi
    - Subdivisi Privasi dan Keamanan Data
    - Subdivisi Etika AI
@@ -1751,7 +1751,7 @@ Fungsi:
 - Melakukan pertemuan triwulanan untuk review strategis
 - Menyetujui rencana kerja tahunan dan anggaran
 - Mengevaluasi kinerja Direktur Eksekutif
-- Memastikan kepatuhan terhadap prinsip-prinsip syariah dan etika AI
+- Memastikan kepatuhan terhadap prinsip-prinsip keislaman dan etika AI
 
 #### 7.2.2. Direktur Eksekutif
 
@@ -1765,9 +1765,9 @@ Fungsi:
 - Memimpin pengembangan AL 'ILLM dan proyek turunan
 - Mengelola tim pengembang AI dan memastikan kualitas teknis
 - Mengawasi integrasi teknologi AI terbaru ke dalam proyek
-- Berkolaborasi dengan Divisi Riset Syariah untuk pengembangan AI Islam
+- Berkolaborasi dengan Divisi Riset Keislaman untuk pengembangan AI Islam
 
-#### 7.2.4. Kepala Divisi Riset Syariah
+#### 7.2.4. Kepala Divisi Riset Keislaman
 
 - Memastikan keakuratan dan kedalaman konten Islam dalam sistem
 - Mengelola tim ulama dan peneliti untuk validasi konten
@@ -1793,7 +1793,7 @@ Fungsi:
 - Memastikan kepatuhan hukum dan regulasi
 - Mengelola risiko legal dan reputasi
 - Mengawasi implementasi kebijakan privasi dan keamanan data
-- Berkolaborasi dengan Divisi Riset Syariah untuk aspek hukum syariah
+- Berkolaborasi dengan Divisi Riset Keislaman untuk aspek hukum Islam
 
 #### 7.2.8. Kepala Divisi Kemitraan
 
@@ -1805,38 +1805,38 @@ Fungsi:
 ### 7.3. Profil Tim Inti
 
 1. Direktur Eksekutif:
-   - Dr. Ahmad Fauzi, Ph.D. in Computer Science, 15 tahun pengalaman di industri tech
-   - Latar belakang: Ex-CTO startup unicorn, alumnus pesantren
+   - Drs. H. Mohamad Syafi' Alielha
+   - Latar belakang: Ketua PBNU, pendiri Islami.co
 
 2. Kepala Divisi Pengembangan AI:
-   - Prof. Siti Aminah, Ph.D. in Artificial Intelligence, peneliti senior di bidang NLP
-   - Latar belakang: 20+ publikasi internasional, pemenang kompetisi AI global
+   - Sabrang Mowo Damar Panuluh, B.Sc.
+   - Latar belakang: pendiri Symbolic.id & Kitiran Foundation
 
-3. Kepala Divisi Riset Syariah:
-   - KH. Dr. Muhammad Ridwan, Ph.D. in Islamic Studies, ahli fiqh kontemporer
-   - Latar belakang: Anggota Dewan Syariah Nasional, penulis 10+ buku Islam
+3. Kepala Divisi Riset Keislaman:
+   - Ahmad Rafiq, Ph.D.
+   - Latar belakang: Ketua Program Studi Doktor UIN Sunan Kalijaga
 
 4. Kepala Divisi Operasional:
-   - Ir. Hasan Basri, MBA, 20 tahun pengalaman manajemen proyek teknologi
-   - Latar belakang: Ex-COO perusahaan teknologi multinasional
+   - Rony Agung Rahmanto
+   - Latar belakang: pakar teknologi informasi
 
 5. Kepala Divisi Keuangan:
-   - Dra. Fatimah Azzahra, CPA, 15 tahun pengalaman di keuangan syariah
-   - Latar belakang: Ex-CFO bank syariah, konsultan keuangan internasional
+   - Durotul Yatimah, M.Hum
+   - Latar belakang: konsultan keuangan
 
 6. Kepala Divisi Hukum:
-   - Adv. Zainuddin, S.H., LL.M., spesialis hukum teknologi dan syariah
-   - Latar belakang: Partner di firma hukum terkemuka, konsultan regulasi fintech
+   - ...
+   - Latar belakang: ...
 
 7. Kepala Divisi Kemitraan:
-   - Hj. Aisyah Putri, M.Sc. in Marketing, 12 tahun pengalaman di tech marketing
-   - Latar belakang: Ex-CMO startup edtech, aktivis pemberdayaan perempuan NU
+   - ...
+   - Latar belakang: ...
 
 ### 7.4. Keterlibatan Ulama dan Ahli NU
 
-1. Dewan Penasihat Syariah:
+1. Dewan Penasihat Keislaman:
    - Terdiri dari 7 ulama senior NU dari berbagai latar belakang keilmuan
-   - Bertemu bulanan untuk review dan fatwa terkait aspek syariah proyek
+   - Bertemu bulanan untuk review dan fatwa terkait aspek keislaman proyek
 
 2. Kolaborasi dengan Lembaga Bahtsul Masail:
    - Kerjasama reguler untuk integrasi hasil bahtsul masail ke dalam sistem AI
@@ -1870,7 +1870,7 @@ Fungsi:
 
 1. Program Pelatihan Berkelanjutan:
    - Kurikulum pelatihan AI untuk staf teknis (triwulanan)
-   - Workshop syariah dan etika AI untuk seluruh karyawan (semesteran)
+   - Workshop keislaman dan etika AI untuk seluruh karyawan (semesteran)
    - Pelatihan soft skills dan leadership (tahunan)
 
 2. Kolaborasi dengan Institusi Pendidikan:
@@ -1887,7 +1887,7 @@ Fungsi:
 
 5. Sertifikasi Profesional:
    - Dukungan untuk sertifikasi industri (e.g., AWS, Google Cloud, IBM AI)
-   - Pengembangan sertifikasi AI Syariah bekerjasama dengan lembaga internasional
+   - Pengembangan sertifikasi AI Islami bekerjasama dengan lembaga internasional
 
 ### 7.7. Strategi Rekrutmen untuk Posisi Kunci
 
@@ -1904,7 +1904,7 @@ Fungsi:
    - Rekrutmen langsung pemenang untuk posisi di tim pengembangan
 
 4. Employer Branding:
-   - Kampanye "Tech for Ummah" untuk menarik talent teknologi Muslim
+   - Kampanye "Tech for Islam" untuk menarik talent teknologi Muslim
    - Presence aktif di konferensi AI dan Islam global
 
 5. Kemitraan dengan Tech Giants:
@@ -2252,7 +2252,7 @@ Strategi Monetisasi Lintas Proyek:
    - Revenue sharing dari transaksi dalam ekosistem aplikasi dan layanan Islam
 
 6. Sponsored Research:
-   - Kolaborasi dengan industri untuk riset terapan AI Syariah
+   - Kolaborasi dengan industri untuk riset terapan AI Islami
 
 7. Event dan Konferensi:
    - Penyelenggaraan acara industri terkait AI dan teknologi Islam
@@ -2267,7 +2267,7 @@ Key Performance Indicators (KPIs) untuk Monetisasi:
 - Average Revenue Per User (ARPU)
 - Net Promoter Score (NPS)
 
-Strategi monetisasi ini dirancang untuk memaksimalkan potensi pendapatan dari setiap proyek turunan, sambil tetap mempertahankan nilai-nilai dan prinsip syariah. Fokus utama adalah pada penyediaan nilai tambah bagi pengguna dan industri, dengan model pendapatan yang berkelanjutan dan etis.
+Strategi monetisasi ini dirancang untuk memaksimalkan potensi pendapatan dari setiap proyek turunan, sambil tetap mempertahankan nilai-nilai dan prinsip syariat. Fokus utama adalah pada penyediaan nilai tambah bagi pengguna dan industri, dengan model pendapatan yang berkelanjutan dan etis.
 
 ### 8.5. Rencana Reinvestasi untuk Pengembangan Berkelanjutan
 
@@ -2302,7 +2302,7 @@ Halaqah Syumuliyah Islamiyah berkomitmen untuk reinvestasi yang signifikan guna 
    e. Inisiatif Sosial dan Edukasi (5%):
       - Program literasi AI untuk komunitas Muslim
       - Dukungan untuk startup AI Islam
-      - Pengembangan kurikulum AI Syariah untuk pesantren dan madrasah
+      - Pengembangan kurikulum AI Islami untuk pesantren dan madrasah
 
 3. Mekanisme Reinvestasi:
 
@@ -2488,7 +2488,7 @@ Dengan implementasi manajemen keuangan yang ketat dan komitmen terhadap transpar
    - Koordinasi yang buruk antar tim dan divisi.
 
 2. Sumber Daya Manusia:
-   - Kesulitan dalam merekrut dan mempertahankan talent AI dan syariah yang berkualitas.
+   - Kesulitan dalam merekrut dan mempertahankan talent AI dan Keislaman yang berkualitas.
    - Konflik internal atau resistensi terhadap perubahan.
 
 3. Kualitas Data:
@@ -2525,26 +2525,26 @@ Dengan implementasi manajemen keuangan yang ketat dan komitmen terhadap transpar
    - Persepsi bahwa proyek lebih mengutamakan keuntungan daripada misi sosial.
    - Kritik terhadap komersialisasi pengetahuan Islam.
 
-#### 9.1.5. Risiko kepatuhan syariah
+#### 9.1.5. Risiko kepatuhan syariat
 
 1. Interpretasi AI yang Kontroversial:
    - AI menghasilkan fatwa atau interpretasi yang bertentangan dengan konsensus ulama.
    - Kesalahan dalam penerapan metodologi usul fiqh oleh AI.
 
 2. Isu Halal dalam Pendanaan:
-   - Penggunaan sumber pendanaan yang tidak sesuai syariah.
+   - Penggunaan sumber pendanaan yang tidak sesuai syariat.
    - Kontroversi terkait model monetisasi dari perspektif Islam.
 
 3. Privasi dan Aurat Digital:
-   - Pelanggaran privasi pengguna dari perspektif syariah.
+   - Pelanggaran privasi pengguna dari perspektif syariat.
    - Isu terkait penyimpanan dan penggunaan data pribadi Muslim.
 
 4. Etika AI dalam Konteks Islam:
    - Dilema etis dalam pengambilan keputusan AI yang melibatkan isu-isu sensitif.
    - Konflik antara efisiensi AI dan pertimbangan etika Islam.
 
-5. Standardisasi Syariah:
-   - Kesulitan dalam menetapkan standar syariah yang diterima secara luas untuk AI.
+5. Standardisasi Syariat:
+   - Kesulitan dalam menetapkan standar syariat yang diterima secara luas untuk AI.
    - Perbedaan interpretasi antar mazhab dalam penerapan teknologi.
 
 ### 9.2. Penilaian Dampak dan Probabilitas Risiko
@@ -2577,7 +2577,7 @@ Untuk setiap risiko yang diidentifikasi, dilakukan penilaian dampak dan probabil
    - Program bug bounty untuk mengidentifikasi dan memperbaiki kerentanan.
 
 3. Kontroversi Teologis:
-   - Pembentukan dewan syariah yang beragam dan representatif.
+   - Pembentukan dewan penasihat yang beragam dan representatif.
    - Transparansi dalam proses pengambilan keputusan AI.
    - Program edukasi publik tentang peran AI dalam studi Islam.
 
@@ -2592,9 +2592,9 @@ Untuk setiap risiko yang diidentifikasi, dilakukan penilaian dampak dan probabil
    - Edukasi pengguna tentang penggunaan etis AI Islam.
 
 6. Privasi dan Aurat Digital:
-   - Pengembangan framework privasi yang sesuai dengan prinsip syariah.
+   - Pengembangan framework privasi yang sesuai dengan prinsip syariat.
    - Implementasi mekanisme consent yang detail dan transparan.
-   - Audit privasi berkala oleh ahli syariah dan teknologi.
+   - Audit privasi berkala oleh ahli agama dan teknologi.
 
 ### 9.4. Rencana Kontingensi
 
@@ -2618,8 +2618,8 @@ Untuk setiap risiko yang diidentifikasi, dilakukan penilaian dampak dan probabil
    - Rencana mitigasi dampak termasuk layanan perlindungan identitas.
    - Analisis forensik komprehensif dan perbaikan sistem.
 
-5. Konflik Syariah Major:
-   - Proses arbitrase syariah yang melibatkan otoritas Islam internasional.
+5. Konflik Syariat Major:
+   - Proses arbitrase syariat yang melibatkan otoritas Islam internasional.
    - Mekanisme untuk menunda atau merevisi fitur kontroversial.
    - Forum dialog terbuka dengan komunitas dan kritikus.
 
@@ -2653,7 +2653,7 @@ Untuk setiap risiko yang diidentifikasi, dilakukan penilaian dampak dan probabil
    - Review tahunan terhadap efektivitas strategi mitigasi risiko.
    - Benchmarking praktik manajemen risiko dengan standar industri global.
 
-Dengan pendekatan komprehensif terhadap manajemen risiko ini, Halaqah Syumuliyah Islamiyah bertujuan untuk mengantisipasi, mengelola, dan memitigasi berbagai risiko yang mungkin timbul, sambil tetap fleksibel dan responsif terhadap tantangan baru yang muncul. Fokus pada transparansi, keterlibatan stakeholder, dan kepatuhan syariah akan membantu membangun kepercayaan dan ketahanan proyek dalam jangka panjang.
+Dengan pendekatan komprehensif terhadap manajemen risiko ini, Halaqah Syumuliyah Islamiyah bertujuan untuk mengantisipasi, mengelola, dan memitigasi berbagai risiko yang mungkin timbul, sambil tetap fleksibel dan responsif terhadap tantangan baru yang muncul. Fokus pada transparansi, keterlibatan stakeholder, dan kepatuhan syariat akan membantu membangun kepercayaan dan ketahanan proyek dalam jangka panjang.
 
 ## 10. Dampak dan Manfaat
 
@@ -2668,7 +2668,7 @@ Dengan pendekatan komprehensif terhadap manajemen risiko ini, Halaqah Syumuliyah
    - Peningkatan kualitas bahtsul masail dengan dukungan AI.
 
 3. Peningkatan Layanan kepada Anggota:
-   - Konsultasi syariah 24/7 melalui chatbot AI.
+   - Konsultasi keagamaan 24/7 melalui chatbot AI.
    - Personalisasi konten dakwah dan pendidikan sesuai kebutuhan anggota.
 
 4. Efisiensi Pengelolaan Zakat dan Wakaf:
@@ -2934,7 +2934,7 @@ Total Biaya Pengembangan Teknologi (5 tahun): Rp 875 miliar
 a. Gaji dan Tunjangan:
 
 - Tim Teknologi (150 orang): Rp 90 miliar
-- Tim Riset Syariah (50 orang): Rp 25 miliar
+- Tim Riset Keislaman (50 orang): Rp 25 miliar
 - Tim Manajemen dan Administrasi (100 orang): Rp 40 miliar
    Subtotal: Rp 155 miliar/tahun
 
@@ -3050,7 +3050,7 @@ Total Tim Teknis: 165 orang
 
 #### 11.2.2. Tim ulama dan akademisi Islam
 
-a. Dewan Syariah (15 orang):
+a. Dewan Penasihat (15 orang):
 
 - Ahli Fiqh (5)
 - Ahli Usul Fiqh (3)
@@ -3082,7 +3082,7 @@ a. Executive Leadership (5 orang):
 - CTO
 - CFO
 - COO
-- Chief Syariah Officer
+- Chief Islamic Officer
 
 b. Project Management (15 orang):
 
@@ -3133,9 +3133,9 @@ a. AI Ethics Specialists (5 orang):
 
 - Untuk memastikan pengembangan AI sesuai dengan etika Islam dan universal
 
-b. Syariah Technology Liaison Officers (10 orang):
+b. Islamic Technology Liaison Officers (10 orang):
 
-- Untuk menjembatani tim teknis dan tim syariah
+- Untuk menjembatani tim teknis dan tim keislaman
 
 c. Islamic UX/UI Designers (8 orang):
 
@@ -3320,27 +3320,27 @@ e. Manuskrip dan Literatur Langka:
 a. Fatwa Teknologi:
 
 - Fatwa dari PBNU mengenai penggunaan AI dalam konteks Islam
-- Panduan syariah untuk pengembangan dan penggunaan teknologi AI
+- Panduan syariat untuk pengembangan dan penggunaan teknologi AI
 
 b. Standardisasi:
 
-- Dukungan dalam pengembangan standar AI Syariah nasional
+- Dukungan dalam pengembangan standar AI Islami nasional
 - Advokasi untuk adopsi standar ini di level OKI
 
 c. Regulasi Data:
 
 - Advokasi untuk kebijakan yang mendukung sharing data untuk riset AI Islam
-- Panduan kepatuhan syariah dalam manajemen data pribadi Muslim
+- Panduan kepatuhan syariat dalam manajemen data pribadi Muslim
 
 d. Insentif Riset:
 
 - Dukungan untuk kebijakan insentif pajak bagi riset AI Islam
-- Advokasi untuk alokasi dana riset nasional untuk AI Syariah
+- Advokasi untuk alokasi dana riset nasional untuk AI Islamm
 
 e. Pendidikan:
 
 - Dukungan untuk integrasi kurikulum AI Islam di pesantren dan madrasah
-- Kebijakan untuk pengakuan sertifikasi AI Syariah
+- Kebijakan untuk pengakuan sertifikasi AI Islami
 
 #### 11.4.3. Jaringan dan kemitraan
 
@@ -3367,7 +3367,7 @@ d. Organisasi Islam Internasional:
 e. Komunitas Developer:
 
 - Pembentukan komunitas developer AI Islam
-- Organizing hackathons dan challenges AI Syariah
+- Organizing hackathons dan challenges AI Islami
 
 f. Media dan Publikasi:
 
@@ -3407,10 +3407,10 @@ Dengan dukungan non-finansial ini, Halaqah Syumuliyah Islamiyah tidak hanya mend
 
 ### 12.1. Framework Evaluasi
 
-1. Balanced Scorecard Syariah:
+1. Balanced Scorecard Syariat:
    - Perspektif Finansial: Keberlanjutan dan efisiensi keuangan
    - Perspektif Stakeholder: Kepuasan pengguna dan mitra
-   - Perspektif Proses Internal: Efektivitas dan kepatuhan syariah
+   - Perspektif Proses Internal: Efektivitas dan kepatuhan syariat
    - Perspektif Pembelajaran dan Pertumbuhan: Inovasi dan pengembangan SDM
 
 2. Impact Evaluation Framework:
@@ -3421,7 +3421,7 @@ Dengan dukungan non-finansial ini, Halaqah Syumuliyah Islamiyah tidak hanya mend
 3. Technology Acceptance Model (TAM) Islam:
    - Perceived Usefulness dalam konteks Islam
    - Perceived Ease of Use sesuai dengan nilai-nilai Islam
-   - Attitude Towards Using berdasarkan prinsip syariah
+   - Attitude Towards Using berdasarkan prinsip syariat
    - Behavioral Intention to Use dalam kerangka ibadah dan muamalah
 
 4. Maqasid Shariah Evaluation:
@@ -3457,9 +3457,9 @@ Dengan dukungan non-finansial ini, Halaqah Syumuliyah Islamiyah tidak hanya mend
    - Jumlah integrasi dengan sistem pihak ketiga
    - Tingkat adopsi oleh lembaga pendidikan dan organisasi Islam
 
-5. KPI Khusus Syariah:
+5. KPI Khusus Syariat:
    - Persentase fatwa yang dihasilkan AI yang divalidasi oleh ulama
-   - Tingkat kepatuhan terhadap prinsip-prinsip syariah dalam operasional
+   - Tingkat kepatuhan terhadap prinsip-prinsip syariat dalam operasional
    - Jumlah inovasi AI yang berkontribusi pada maqasid syariah
    - Dampak terhadap literasi Islam di komunitas pengguna
 
@@ -3475,10 +3475,10 @@ Dengan dukungan non-finansial ini, Halaqah Syumuliyah Islamiyah tidak hanya mend
    - Deep-dive interviews dengan pengguna pilihan
    - Focus group discussions dengan berbagai segmen pengguna
 
-3. Audit Syariah:
-   - Review berkala oleh Dewan Syariah
+3. Audit Syariat:
+   - Review berkala oleh Dewan Penasihat
    - Analisis konten AI oleh tim ulama
-   - Tracking kepatuhan syariah dalam proses pengembangan
+   - Tracking kepatuhan syariat dalam proses pengembangan
 
 4. Analisis Big Data:
    - Machine learning untuk pattern recognition dalam penggunaan
@@ -3515,7 +3515,7 @@ Dengan dukungan non-finansial ini, Halaqah Syumuliyah Islamiyah tidak hanya mend
 4. Evaluasi Kuartalan:
    - Presentasi progress kepada stakeholders utama
    - Review dan penyesuaian strategi
-   - Audit kepatuhan syariah dan regulatori
+   - Audit kepatuhan syariat dan regulatori
 
 5. Evaluasi Tahunan:
    - Comprehensive impact assessment
@@ -3587,7 +3587,7 @@ Dengan dukungan non-finansial ini, Halaqah Syumuliyah Islamiyah tidak hanya mend
    - Sistem rekomendasi untuk continuous learning path bagi pengguna
 
 7. Syariah Compliance Evolution:
-   - Regular fiqh tech symposiums untuk update guideline syariah
+   - Regular fiqh tech symposiums untuk update guideline syariat
    - Collaborative ijtihad platform untuk isu-isu kontemporer
    - Dynamic fatwa system yang adaptif terhadap konteks dan perkembangan zaman
 
@@ -3696,7 +3696,7 @@ Dengan framework evaluasi yang komprehensif dan mekanisme perbaikan berkelanjuta
 
 1. Kementerian Agama RI:
    - Integrasi AL 'ILLM dalam sistem informasi keagamaan nasional
-   - Kerjasama dalam pengembangan standar AI Syariah nasional
+   - Kerjasama dalam pengembangan standar AI Islami nasional
    - Implementasi AI untuk optimalisasi layanan haji dan umrah
 
 2. Kominfo:
@@ -3710,7 +3710,7 @@ Dengan framework evaluasi yang komprehensif dan mekanisme perbaikan berkelanjuta
    - Program sandbox regulasi untuk inovasi AI dalam keuangan syariah
 
 4. Badan Standardisasi Nasional (BSN):
-   - Pengembangan Standar Nasional Indonesia (SNI) untuk AI Syariah
+   - Pengembangan Standar Nasional Indonesia (SNI) untuk AI Islami
    - Kerjasama dalam sertifikasi dan akreditasi produk AI Islam
    - Kolaborasi untuk standarisasi halal supply chain berbasis AI
 
@@ -3785,7 +3785,7 @@ Dengan framework evaluasi yang komprehensif dan mekanisme perbaikan berkelanjuta
    - Shared go-to-market strategies untuk produk hasil kolaborasi
 
 5. Standardization and Best Practices:
-   - Kolaborasi dalam pengembangan standar AI Syariah internasional
+   - Kolaborasi dalam pengembangan standar AI Islami internasional
    - Pembentukan working groups untuk best practices dalam AI Islam
    - Joint efforts dalam advokasi dan policy-making terkait AI dan Islam
 
@@ -3857,7 +3857,7 @@ Melalui rencana kolaborasi dan kemitraan yang komprehensif ini, Halaqah Syumuliy
 3. Mekanisme Kerja:
    - Pertemuan reguler bulanan untuk review perkembangan proyek
    - Sesi konsultasi ad-hoc untuk isu-isu mendesak
-   - Publikasi annual report tentang status kepatuhan syariah proyek
+   - Publikasi annual report tentang status kepatuhan syariat proyek
 
 #### 14.2.2. Proses audit Dewan Penasihat berkala untuk AL 'ILLM dan proyek turunan
 
@@ -3872,7 +3872,7 @@ Melalui rencana kolaborasi dan kemitraan yang komprehensif ini, Halaqah Syumuliy
    - Review kebijakan privasi dan keamanan data
 
 3. Sertifikasi Kepatuhan:
-   - Pengembangan standar "AI Syariah Compliance" bersama Dewan Syariah Nasional
+   - Pengembangan standar "AI Syariah Compliance" bersama Majelis Ulama Indonesia
    - Proses sertifikasi tahunan untuk AL 'ILLM dan proyek turunan
    - Publikasi hasil sertifikasi untuk transparansi publik
 
@@ -4148,122 +4148,108 @@ Dengan dukungan penuh dari seluruh elemen NU dan mitra strategis, Halaqah Syumul
 
 #### A.1. Arsitektur Sistem
 
-AL 'ILLM (Authorized Intelligence Islamic Large Language Model) dirancang dengan arsitektur modular yang memungkinkan fleksibilitas dan skalabilitas. Berikut adalah komponen utama dari arsitektur sistem:
+AL 'ILLM dirancang dengan arsitektur modular dan terdistribusi yang memungkinkan skalabilitas dan fleksibilitas maksimal:
 
-1. **Lapisan Data (Data Layer)**:
-   - **Corpus Digital Islam**: Database komprehensif teks-teks Islam dari berbagai sumber dan mazhab.
-   - **Data Kontekstual**: Informasi historis, geografis, dan sosio-kultural untuk kontekstualisasi.
-   - **User Data**: Data pengguna terenkripsi untuk personalisasi (dengan izin pengguna).
+1. **Data Layer**:
+   - **Distributed Data Storage**: Menggunakan Apache Cassandra dan MongoDB untuk penyimpanan data terdistribusi.
+   - **Data Lake**: Implementasi data lake menggunakan Apache Hadoop dan Delta Lake untuk penyimpanan data terstruktur dan tidak terstruktur.
+   - **Real-time Streaming**: Apache Kafka untuk streaming data real-time.
 
-2. **Lapisan Pemrosesan (Processing Layer)**:
-   - **NLP Engine**: Untuk analisis semantik dan sintaksis teks-teks Islam dalam berbagai bahasa.
-   - **Inference Engine**: Menggunakan logika fuzzy dan reasoning probabilistik untuk interpretasi hukum Islam.
-   - **Machine Learning Core**: Untuk pembelajaran adaptif dan peningkatan performa sistem.
+2. **Processing Layer**:
+   - **Distributed Computing**: Apache Spark untuk pemrosesan data terdistribusi.
+   - **GPU Acceleration**: NVIDIA CUDA untuk akselerasi komputasi pada GPU.
+   - **Quantum Computing Integration**: IBM Qiskit untuk eksperimen dengan algoritma kuantum.
 
-3. **Lapisan Aplikasi (Application Layer)**:
-   - **API Gateway**: Untuk integrasi dengan aplikasi eksternal dan microservices.
-   - **Query Processor**: Menangani dan mengoptimalkan query pengguna.
-   - **Content Generator**: Menghasilkan konten Islam yang dipersonalisasi.
+3. **AI and ML Layer**:
+   - **Deep Learning Framework**: PyTorch dan TensorFlow dengan dukungan untuk distributed training.
+   - **AutoML**: H2O.ai dan AutoKeras untuk optimasi model otomatis.
+   - **Federated Learning**: TensorFlow Federated untuk pembelajaran terdistribusi yang menjaga privasi.
 
-4. **Lapisan Presentasi (Presentation Layer)**:
-   - **Web Interface**: Antarmuka web responsif untuk akses via browser.
-   - **Mobile Apps**: Aplikasi native untuk iOS dan Android.
-   - **Voice Interface**: Asisten suara Islam untuk interaksi hands-free.
+4. **Knowledge Representation Layer**:
+   - **Graph Database**: Neo4j untuk representasi pengetahuan berbasis graf.
+   - **Ontology Management**: Protégé dan Apache Jena untuk manajemen ontologi Islam.
+   - **Semantic Web**: RDF dan OWL untuk representasi data semantik.
 
-5. **Lapisan Keamanan (Security Layer)**:
-   - **Encryption Module**: Untuk keamanan data end-to-end.
-   - **Authentication System**: Menggunakan multi-factor authentication.
-   - **Audit Trail**: Untuk logging dan monitoring aktivitas sistem.
+5. **API and Integration Layer**:
+   - **API Gateway**: Kong API Gateway untuk manajemen API.
+   - **Service Mesh**: Istio untuk manajemen microservices.
+   - **Event-Driven Architecture**: Apache Pulsar untuk arsitektur berbasis event.
 
-6. **Lapisan Ontologi (Ontology Layer)**:
-   - **Islamic Knowledge Graph**: Representasi terstruktur dari konsep-konsep Islam dan relasinya.
-   - **Ontology Management System**: Untuk pemeliharaan dan pengembangan ontologi secara berkelanjutan.
+6. **Security and Compliance Layer**:
+   - **Encryption**: Homomorphic encryption untuk komputasi pada data terenkripsi.
+   - **Blockchain**: Hyperledger Fabric untuk manajemen identitas dan audit trail.
+   - **Privacy-Preserving ML**: Differential privacy dan secure multi-party computation.
 
-7. **Modul Multiaksara (Multiscript Module)**:
-   - **OCR Multiaksara**: Untuk digitalisasi teks dalam berbagai sistem tulisan.
-   - **Transliterasi Engine**: Konversi antar sistem tulisan secara akurat.
+7. **Presentation Layer**:
+   - **Progressive Web Apps**: React dan Vue.js untuk antarmuka web responsif.
+   - **Cross-Platform Mobile**: Flutter untuk pengembangan aplikasi mobile.
+   - **Voice and Conversational UI**: Rasa dan Mozilla DeepSpeech untuk antarmuka percakapan.
 
-#### A.2. Teknologi Utama yang Digunakan
+#### A.2. Teknologi Utama
 
-1. **Natural Language Processing (NLP)**:
-   - **Bahasa**: Arab, Indonesia, Inggris, dan bahasa-bahasa Muslim utama lainnya.
-   - **Model Bahasa**: BERT, GPT-3, dan model bahasa khusus Islam.
-   - **Penerjemahan Otomatis**: Dengan pemahaman konteks keislaman yang mendalam.
+1. **Natural Language Processing**:
+   - **Multilingual Models**: XLM-RoBERTa dan mBERT untuk pemahaman bahasa multibahasa.
+   - **Neural Machine Translation**: Transformer-based models dengan adaptasi domain untuk teks Islami.
+   - **Text-to-Speech and Speech-to-Text**: Wav2Vec 2.0 dan Tacotron 2 dengan fine-tuning untuk bahasa Arab dan dialek regional.
 
-2. **Machine Learning dan Deep Learning**:
-   - **Framework**: TensorFlow, PyTorch, dan Keras.
-   - **Algoritma**: RNN, LSTM, Transformer, dan algoritma khusus NLP Islam.
-   - **Pembelajaran Adaptif**: Menggunakan reinforcement learning dan supervised learning.
+2. **Machine Learning and Deep Learning**:
+   - **Transformer Architecture**: GPT-3 dan BERT dengan domain adaptation untuk teks Islami.
+   - **Reinforcement Learning**: PPO dan SAC untuk pembelajaran adaptif.
+   - **Few-Shot Learning**: Prototypical Networks untuk adaptasi cepat ke domain baru.
 
-3. **Big Data Analytics**:
-   - **Penyimpanan Data**: Hadoop, Spark, dan NoSQL databases.
-   - **Analisis Data**: Pandas, NumPy, dan Scikit-learn.
-   - **Visualisasi Data**: Matplotlib, Seaborn, dan Tableau.
+3. **Computer Vision**:
+   - **Object Detection**: YOLOv5 dan EfficientDet untuk deteksi objek dalam artefak Islam.
+   - **Image Segmentation**: Mask R-CNN untuk segmentasi halaman manuskrip.
+   - **OCR**: Tesseract dengan custom training untuk naskah Arab dan aksara Nusantara.
 
-4. **Computer Vision**:
-   - **Digitalisasi Manuskrip**: Menggunakan OCR dan image processing.
-   - **Klasifikasi Artefak Islam**: Menggunakan CNN dan transfer learning.
+4. **Knowledge Graphs and Semantic Technologies**:
+   - **Graph Neural Networks**: GraphSAGE dan GCN untuk pembelajaran pada grafik pengetahuan Islam.
+   - **Entity Linking**: BLINK (Bi-encoder BERT) untuk menghubungkan entitas teks dengan basis pengetahuan.
+   - **Question Answering over KG**: KGQA dengan BERT dan GNN untuk menjawab pertanyaan kompleks.
 
-5. **Chatbots dan Asisten Virtual**:
-   - **Platform**: Dialogflow, Rasa, dan Microsoft Bot Framework.
-   - **Kemampuan**: Konsultasi keagamaan, tanya-jawab, dan personalisasi pembelajaran.
+5. **Explainable AI (XAI)**:
+   - **Local Explanations**: SHAP dan LIME untuk interpretasi prediksi model.
+   - **Global Explanations**: TCAV untuk konsep-level interpretability.
+   - **Counterfactual Explanations**: DiCE untuk generasi penjelasan kontrafaktual.
 
-6. **Recommender Systems**:
-   - **Algoritma**: Collaborative filtering, content-based filtering, dan hybrid models.
-   - **Personalisasi**: Berdasarkan profil dan preferensi pengguna.
+6. **Edge Computing and IoT**:
+   - **Edge AI**: TensorFlow Lite dan ONNX Runtime untuk inferensi di perangkat edge.
+   - **IoT Protocols**: MQTT dan CoAP untuk komunikasi IoT ringan.
+   - **Sensor Fusion**: Kalman filters dan particle filters untuk integrasi data sensor.
 
-7. **Speech Recognition dan Text-to-Speech**:
-   - **Teknologi**: Google Cloud Speech-to-Text, Amazon Polly, dan IBM Watson.
-   - **Fitur**: Transkripsi otomatis ceramah dan kajian Islam, Al-Qur'an audio interaktif.
+#### A.3. Infrastruktur dan DevOps
 
-8. **Blockchain**:
-   - **Penggunaan**: Manajemen zakat dan wakaf yang transparan.
-   - **Teknologi**: Ethereum, Hyperledger, dan Solana.
+1. **Cloud and Hybrid Infrastructure**:
+   - **Multi-Cloud Strategy**: Kombinasi AWS, Google Cloud, dan Azure dengan Anthos untuk manajemen multi-cloud.
+   - **Serverless Computing**: AWS Lambda, Google Cloud Functions, dan Azure Functions untuk komputasi event-driven.
+   - **Container Orchestration**: Kubernetes dengan Istio untuk service mesh.
 
-9. **Augmented Reality (AR) dan Virtual Reality (VR)**:
-   - **Platform**: Unity, Unreal Engine, dan ARKit/ARCore.
-   - **Aplikasi**: Simulasi virtual manasik haji dan umrah, rekonstruksi digital situs-situs bersejarah Islam.
+2. **CI/CD and DevOps**:
+   - **GitOps**: ArgoCD dan Flux untuk deployment berbasis Git.
+   - **Observability**: Prometheus, Grafana, dan Jaeger untuk monitoring dan tracing.
+   - **Infrastructure as Code**: Terraform dan Ansible untuk manajemen infrastruktur.
 
-10. **Internet of Things (IoT)**:
-    - **Penggunaan**: Manajemen masjid pintar, monitoring halal supply chain.
-    - **Teknologi**: Raspberry Pi, Arduino, dan ESP32.
+3. **Security and Compliance**:
+   - **Zero Trust Security**: BeyondCorp framework untuk akses berbasis identitas.
+   - **Compliance Automation**: Open Policy Agent (OPA) untuk kebijakan sebagai kode.
+   - **Secrets Management**: HashiCorp Vault untuk manajemen rahasia.
 
-#### A.3. Spesifikasi Teknis Lainnya
+4. **Data Governance and Ethics**:
+   - **Data Lineage**: Apache Atlas untuk pelacakan asal-usul data.
+   - **Ethical AI Framework**: Terintegrasi dengan AI Fairness 360 dan What-If Tool untuk deteksi dan mitigasi bias.
+   - **Privacy-Preserving Analytics**: Aplikasi differential privacy dengan Google's Privacy on Beam.
 
-1. **Skalabilitas**:
-   - **Infrastruktur Cloud**: AWS, Google Cloud, dan Microsoft Azure.
-   - **Microservices Architecture**: Menggunakan Docker dan Kubernetes.
-   - **Load Balancing**: Menggunakan NGINX dan HAProxy.
+5. **Performance and Scalability**:
+   - **Global Load Balancing**: Cloudflare untuk CDN dan load balancing global.
+   - **Database Sharding**: Vitess untuk sharding MySQL di skala besar.
+   - **Caching**: Redis on Flash untuk caching high-throughput.
 
-2. **Keamanan**:
-   - **Enkripsi**: TLS/SSL untuk data in-transit, AES-256 untuk data at-rest.
-   - **Authentication**: OAuth 2.0, JWT, dan multi-factor authentication.
-   - **Penetration Testing**: Dilakukan secara berkala oleh pihak ketiga.
+6. **Development Environment**:
+   - **Collaborative Coding**: GitHub Codespaces untuk lingkungan pengembangan cloud.
+   - **Notebook Environment**: JupyterHub dengan GPU support untuk eksperimen kolaboratif.
+   - **Model Versioning**: MLflow untuk pelacakan eksperimen dan manajemen model.
 
-3. **Kinerja**:
-   - **Waktu Respons**: <500ms untuk 99% query.
-   - **Throughput**: Dapat menangani 10,000+ query per detik.
-   - **Optimisasi**: Menggunakan caching (Redis), indexing, dan query optimization.
-
-4. **Pengujian**:
-   - **Unit Testing**: Menggunakan JUnit, PyTest, dan NUnit.
-   - **Integration Testing**: Menggunakan Postman dan SoapUI.
-   - **Performance Testing**: Menggunakan JMeter dan LoadRunner.
-
-5. **Pengembangan**:
-   - **Metodologi**: Agile Development dengan Sprint 2 mingguan.
-   - **CI/CD**: Menggunakan Jenkins, GitLab CI, dan CircleCI.
-   - **Version Control**: Menggunakan Git dan GitHub/GitLab.
-
-6. **Monitoring dan Logging**:
-   - **Monitoring**: Prometheus, Grafana, dan ELK Stack.
-   - **Logging**: Fluentd, Logstash, dan Splunk.
-   - **Alerting**: PagerDuty dan Opsgenie.
-
-7. **Ekosistem Pengembangan**:
-   - **IDE**: Visual Studio Code, PyCharm, dan IntelliJ IDEA.
-   - **Package Manager**: npm, pip, dan Maven.
-   - **Collaboration Tools**: Slack, Microsoft Teams, dan Jira.
+Spesifikasi teknis ini dirancang untuk mendukung skala, kompleksitas, dan kebutuhan unik dari AL 'ILLM dan proyek-proyek turunannya, sambil memastikan fleksibilitas untuk adopsi teknologi baru di masa depan.
 
 ### B. Profil Lengkap Tim Inti
 
