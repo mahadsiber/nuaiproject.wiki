@@ -647,7 +647,7 @@ graph LR
 
 ```mermaid
 mindmap
-  root((AL 'ILLM))
+  root((AL `ILLM))
     Pencarian Semantik Multibahasa
       Bahasa Arab
       Bahasa Indonesia
