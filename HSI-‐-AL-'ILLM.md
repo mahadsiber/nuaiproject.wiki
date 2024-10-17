@@ -963,273 +963,692 @@ Berdasarkan platform inti AL 'ILLM, beberapa proyek turunan dikembangkan untuk m
 
 #### 4.2.1. Halal Supply Chain Management System (HSCMS)
 
-Deskripsi:
+##### Deskripsi HSCMS
+
 HSCMS adalah sistem manajemen rantai pasok berbasis AI untuk industri halal, yang memastikan integritas halal dari hulu ke hilir.
 
-Fitur utama:
+##### Fitur utama HSCMS
 
 - Pelacakan real-time produk halal menggunakan teknologi blockchain dan IoT.
 - Verifikasi otomatis sertifikasi halal dan kesesuaian bahan baku.
 - Analisis prediktif untuk optimalisasi inventori dan distribusi.
 - Sistem peringatan dini untuk potensi kontaminasi non-halal.
 
-Manfaat:
+##### Manfaat HSCMS
 
 - Meningkatkan efisiensi operasional dalam industri halal.
 - Memperkuat kepercayaan konsumen melalui transparansi rantai pasok.
 - Memfasilitasi kepatuhan terhadap standar halal global.
 
+##### Alur Kerja HSCMS
+
+```mermaid
+graph TD
+    A[Input: Data produk & supplier] --> B[Proses: Verifikasi sertifikasi halal]
+    A --> C[Input: Data logistik & inventori]
+    B --> D[Proses: Tracking real-time dengan IoT]
+    C --> D
+    D --> E[Proses: Analisis rantai pasok]
+    E --> F[Proses: Deteksi risiko kontaminasi]
+    F --> G[Proses: Optimasi rute & inventori]
+    G --> H[Output: Dashboard kepatuhan halal]
+    G --> I[Output: Laporan analitik rantai pasok]
+    G --> J[Output: Rekomendasi optimasi]
+    F --> K[Output: Peringatan dini kontaminasi]
+```
+
+##### Narasi Penggunaan HSCMS
+
+Pak Ahmad, manajer rantai pasok di perusahaan makanan halal terkemuka, menghadapi tantangan dalam memastikan integritas halal produknya. Saat menerima laporan potensi kontaminasi pada salah satu batch produk, ia segera mengakses dashboard HSCMS.
+
+Sistem menampilkan visualisasi lengkap perjalanan produk dari pemasok hingga distribusi. Pak Ahmad mengidentifikasi titik kritis pada tahap transportasi, di mana sensor IoT mendeteksi suhu di luar batas aman.
+
+Dengan informasi ini, Pak Ahmad dapat mengisolasi batch tersebut dan menginisiasi recall sebelum produk mencapai konsumen. HSCMS memungkinkan perusahaan untuk bertindak proaktif, menjaga integritas produk halal, dan mempertahankan kepercayaan konsumen.
+
 #### 4.2.2. Islamic Financial Risk Management Tool (IFRMT)
 
-Deskripsi:
+##### Deskripsi IFRMT
+
 IFRMT adalah alat analisis risiko keuangan syariah berbasis AI yang membantu lembaga keuangan Islam dalam manajemen risiko.
 
-Fitur utama:
+##### Fitur utama IFRMT
 
 - Penilaian risiko syariah otomatis untuk produk dan transaksi keuangan.
 - Simulasi skenario berbasis AI untuk stress testing.
 - Rekomendasi mitigasi risiko yang sesuai dengan prinsip syariah.
 - Dashboard analitik real-time untuk monitoring risiko.
 
-Manfaat:
+##### Manfaat IFRMT
 
 - Meningkatkan kualitas pengambilan keputusan dalam lembaga keuangan syariah.
 - Memperkuat kepatuhan terhadap prinsip-prinsip keuangan Islam.
 - Meningkatkan stabilitas dan ketahanan sistem keuangan syariah.
 
+##### Alur Kerja IFRMT
+
+```mermaid
+graph TD
+    A[Input: Data transaksi keuangan] --> B[Proses: Klasifikasi transaksi syariah]
+    A --> C[Input: Parameter risiko syariah]
+    B --> D[Proses: Analisis risiko syariah]
+    C --> D
+    D --> E[Proses: Simulasi skenario Monte Carlo]
+    E --> F[Proses: Stress testing syariah]
+    F --> G[Proses: Penilaian kepatuhan]
+    G --> H[Output: Laporan risiko terperinci]
+    G --> I[Output: Visualisasi profil risiko]
+    G --> J[Output: Rekomendasi mitigasi risiko]
+    F --> K[Output: Hasil stress test]
+```
+
+##### Narasi Penggunaan IFRMT
+
+Bu Aminah, kepala divisi manajemen risiko Bank Syariah Berkah, sedang mempersiapkan peluncuran produk pembiayaan baru. Untuk memastikan kepatuhan syariah dan mitigasi risiko, ia menggunakan IFRMT untuk menjalankan simulasi berbasis AI.
+
+Sistem menganalisis produk dari berbagai aspek syariah dan finansial, mempertimbangkan beragam skenario. IFRMT menyajikan laporan yang mengidentifikasi potensi isu syariah dalam struktur akad dan memberikan proyeksi risiko beserta rekomendasi mitigasi.
+
+Dengan insight dari IFRMT, tim Bu Aminah dapat menyempurnakan produk, memastikan kepatuhan syariah, dan meminimalkan risiko sebelum peluncuran. Hal ini meningkatkan efisiensi proses pengembangan produk dan memperkuat posisi bank dalam industri keuangan syariah.
+
 #### 4.2.3. Islamic Education Platform (IEP)
 
-Deskripsi:
+##### Deskripsi IEP
+
 IEP adalah platform e-learning Islam dengan personalisasi berbasis AI, menyediakan pendidikan Islam berkualitas untuk berbagai tingkatan.
 
-Fitur utama:
+##### Fitur utama IEP
 
 - Kurikulum adaptif yang menyesuaikan dengan tingkat pengetahuan dan gaya belajar pengguna.
 - Sistem tutor AI yang dapat menjawab pertanyaan dan memberikan penjelasan kontekstual.
 - Analisis kemajuan belajar dengan rekomendasi perbaikan personal.
 - Integrasi multimedia, termasuk AR/VR untuk pengalaman belajar immersive.
 
-Manfaat:
+##### Manfaat IEP
 
 - Demokratisasi akses ke pendidikan Islam berkualitas.
 - Peningkatan efektivitas pembelajaran melalui personalisasi.
 - Memfasilitasi pendidikan Islam seumur hidup untuk semua kalangan.
 
+##### Alur Kerja IEP
+
+```mermaid
+graph TD
+    A[Input: Profil pelajar] --> B[Proses: Asesmen tingkat pengetahuan]
+    A --> C[Input: Konten edukasi Islam]
+    B --> D[Proses: Personalisasi kurikulum]
+    C --> D
+    D --> E[Proses: Penyampaian materi adaptif]
+    E --> F[Proses: Interaksi dengan AI tutor]
+    F --> G[Proses: Evaluasi kemajuan real-time]
+    G --> H[Output: Laporan perkembangan individual]
+    G --> I[Output: Rekomendasi pembelajaran lanjutan]
+    G --> J[Output: Visualisasi kemajuan belajar]
+    F --> K[Output: Jawaban pertanyaan kontekstual]
+```
+
+##### Narasi Penggunaan IEP
+
+Fatimah, seorang profesional di pelosok Sumatra, ingin memperdalam ilmu agamanya namun terkendala akses dan waktu. Ia menemukan solusi melalui IEP, platform pembelajaran Islam digital.
+
+IEP menyusun kurikulum personal untuk Fatimah, menyesuaikan dengan tingkat pengetahuannya. Platform ini menyediakan materi pembelajaran dari ulama terkemuka dalam berbagai format: video, audio, dan teks.
+
+Ketika menemui kesulitan, Fatimah dapat berkonsultasi dengan AI tutor atau bergabung dalam sesi virtual dengan ustadz. IEP juga memfasilitasi forum diskusi online, memungkinkan pertukaran ilmu dengan pelajar lain.
+
+Setelah enam bulan, Fatimah mencatat peningkatan signifikan dalam pemahaman agamanya. IEP tidak hanya memberikan akses ke ilmu, tetapi juga mendorong pembelajaran berkelanjutan dan penerapan ajaran Islam dalam kehidupan sehari-hari.
+
 #### 4.2.4. Halal Product Development Platform (HPDP)
 
-Deskripsi:
+##### Deskripsi HPDP
+
 HPDP adalah platform untuk pengembangan produk halal dengan dukungan AI, membantu perusahaan dalam inovasi produk yang sesuai syariah.
 
-Fitur utama:
+##### Fitur utama HPDP
 
 - Database komprehensif bahan halal dengan update otomatis.
 - Simulasi formulasi produk dengan analisis kehalalan real-time.
 - Prediksi tren pasar halal menggunakan analisis big data.
 - Sistem rekomendasi untuk substitusi bahan non-halal.
 
-Manfaat:
+##### Manfaat HPDP
 
 - Mempercepat proses inovasi dalam industri produk halal.
 - Meningkatkan efisiensi R&D dan mengurangi time-to-market.
 - Memastikan kepatuhan produk terhadap standar halal global.
 
+##### Alur Kerja HPDP
+
+```mermaid
+graph TD
+    A[Input: Spesifikasi produk] --> B[Proses: Analisis kehalalan bahan]
+    A --> C[Input: Data tren pasar halal]
+    B --> D[Proses: Formulasi produk halal]
+    C --> D
+    D --> E[Proses: Simulasi proses produksi]
+    E --> F[Proses: Analisis kesesuaian syariah]
+    F --> G[Proses: Prediksi penerimaan pasar]
+    G --> H[Output: Blueprint produk halal]
+    G --> I[Output: Laporan kelayakan pasar]
+    G --> J[Output: Rekomendasi strategi pemasaran]
+    F --> K[Output: Sertifikasi halal virtual]
+```
+##### Narasi Penggunaan HPDP
+
+Dr. Yusuf, peneliti senior di laboratorium farmasi syariah, menghadapi tantangan dalam pengembangan obat kanker yang memenuhi standar halal. Menggunakan HPDP, ia menginput formula obat untuk dianalisis.
+
+Sistem mengidentifikasi komponen yang berpotensi tidak halal dan menyarankan beberapa alternatif halal dengan efektivitas serupa. Dr. Yusuf kemudian menjalankan simulasi formulasi menggunakan saran tersebut.
+
+HPDP memberikan prediksi performa obat, potensi efek samping, dan saran penyesuaian dosis. Dengan bantuan platform ini, tim Dr. Yusuf berhasil mengembangkan obat kanker halal yang efektif dalam waktu yang lebih singkat dari biasanya.
+
+Keberhasilan ini membuka jalan bagi pengembangan obat-obatan halal lainnya, memberikan pilihan pengobatan yang sesuai syariah bagi pasien Muslim.
+
 #### 4.2.5. Islamic Compliance Audit Tool (ICAT)
 
-Deskripsi:
+##### Deskripsi ICAT
+
 ICAT adalah sistem audit kepatuhan syariah otomatis berbasis AI untuk lembaga dan produk keuangan Islam.
 
-Fitur utama:
+##### Fitur utama ICAT
 
 - Analisis dokumen otomatis untuk identifikasi isu kepatuhan syariah.
 - Deteksi anomali dalam transaksi keuangan syariah.
 - Pelaporan audit terstandarisasi dengan rekomendasi perbaikan.
 - Integrasi dengan standar syariah global dan lokal.
 
-Manfaat:
+##### Manfaat ICAT
 
 - Meningkatkan efisiensi dan akurasi proses audit syariah.
 - Memastikan konsistensi dalam penilaian kepatuhan syariah.
 - Meningkatkan transparansi dan kepercayaan dalam industri keuangan Islam.
 
+##### Alur Kerja ICAT
+
+```mermaid
+graph TD
+    A[Input: Data operasional] --> B[Proses: Analisis dokumen otomatis]
+    A --> C[Input: Standar syariah]
+    B --> D[Proses: Verifikasi kepatuhan syariah]
+    C --> D
+    D --> E[Proses: Identifikasi anomali transaksi]
+    E --> F[Proses: Penilaian risiko kepatuhan]
+    F --> G[Proses: Generasi laporan audit]
+    G --> H[Output: Laporan audit syariah terperinci]
+    G --> I[Output: Visualisasi tingkat kepatuhan]
+    G --> J[Output: Rekomendasi perbaikan spesifik]
+    F --> K[Output: Peringatan dini ketidakpatuhan]
+```
+
+##### Narasi Penggunaan ICAT
+
+Ustadz Hasan, auditor syariah senior di lembaga keuangan Islam, menghadapi tugas mengaudit kepatuhan syariah dari lebih dari 1000 transaksi kompleks dalam waktu terbatas. Ia menggunakan ICAT untuk mengefisienkan proses ini.
+
+Setelah meng-upload data transaksi, ICAT melakukan analisis mendalam, membandingkan setiap transaksi dengan standar syariah terkini dari berbagai mazhab. Sistem mengidentifikasi transaksi yang memerlukan review lebih lanjut, disertai penjelasan tentang potensi isu syariah.
+
+ICAT juga menyarankan solusi berdasarkan preseden dan fatwa terkini. Proses yang biasanya memakan waktu berminggu-minggu kini dapat diselesaikan dalam hitungan hari, dengan tingkat akurasi dan kedalaman analisis yang tinggi.
+
+Penggunaan ICAT memungkinkan Ustadz Hasan untuk fokus pada kasus-kasus kompleks yang membutuhkan penilaian manusia, sementara sistem menangani tugas-tugas rutin dengan efisien.
+
 #### 4.2.6. Zakat and Waqf Management System (ZWMS)
 
-Deskripsi:
+##### Deskripsi ZWMS
+
 ZWMS adalah sistem manajemen zakat dan wakaf terintegrasi dengan AI untuk optimalisasi pengumpulan dan distribusi dana sosial Islam.
 
-Fitur utama:
+##### Fitur utama ZWMS
 
 - Kalkulasi zakat otomatis dengan mempertimbangkan berbagai mazhab fiqh.
 - Alokasi dana cerdas berdasarkan analisis kebutuhan dan dampak.
 - Pelacakan distribusi zakat dan wakaf menggunakan blockchain.
 - Analisis dampak sosial-ekonomi dari program zakat dan wakaf.
 
-Manfaat:
+##### Manfaat ZWMS
 
 - Meningkatkan efisiensi dan transparansi dalam pengelolaan zakat dan wakaf.
 - Optimalisasi dampak sosial dari dana zakat dan wakaf.
 - Meningkatkan kepercayaan muzakki dan wakif melalui akuntabilitas yang lebih baik.
 
+##### Alur Kerja ZWMS
+
+```mermaid
+graph TD
+    A[Input: Data muzakki & aset] --> B[Proses: Kalkulasi zakat otomatis]
+    A --> C[Input: Data mustahik & program]
+    B --> D[Proses: Alokasi dana optimal]
+    C --> D
+    D --> E[Proses: Tracking distribusi blockchain]
+    E --> F[Proses: Analisis dampak sosial-ekonomi]
+    F --> G[Proses: Optimasi program zakat/wakaf]
+    G --> H[Output: Laporan distribusi terperinci]
+    G --> I[Output: Analisis dampak visual]
+    G --> J[Output: Rekomendasi program masa depan]
+    F --> K[Output: Peta dampak geografis]
+```
+
+##### Narasi Penggunaan ZWMS
+
+Lembaga Amil Zakat Nasional (LAZNAS) Al-Amanah mengimplementasikan ZWMS untuk meningkatkan efisiensi pengelolaan zakat dan wakaf. Sistem ini mengintegrasikan berbagai aspek manajemen, dari pengumpulan hingga distribusi dana.
+
+ZWMS memfasilitasi kalkulasi zakat otomatis bagi muzakki, mempertimbangkan berbagai mazhab fiqh. Untuk pengelolaan wakaf, sistem menyediakan analisis portofolio dan rekomendasi investasi yang sesuai syariah.
+
+Fitur blockchain dalam ZWMS memungkinkan transparansi penuh dalam alokasi dana. Muzakki dan wakif dapat melacak penggunaan kontribusi mereka secara real-time. Sistem juga menganalisis dampak sosial-ekonomi dari program yang dijalankan, memberikan insight untuk optimalisasi distribusi dana di masa depan.
+
+Implementasi ZWMS meningkatkan kepercayaan publik terhadap LAZNAS Al-Amanah, yang tercermin dari peningkatan signifikan dalam pengumpulan zakat dan wakaf.
+
 #### 4.2.7. Islamic Content Moderation Tool (ICMT)
 
-Deskripsi:
+##### Deskripsi ICMT
+
 ICMT adalah alat moderasi konten online berbasis AI yang sesuai dengan prinsip Islam, membantu platform digital menjaga lingkungan online yang sehat dan sesuai syariat.
 
-Fitur utama:
+##### Fitur utama ICMT
 
 - Deteksi otomatis konten yang melanggar nilai-nilai Islam.
 - Klasifikasi tema dan topik Islam untuk pengategorian konten.
 - Analisis sentimen terhadap isu-isu keislaman.
 - Sistem rekomendasi konten alternatif yang sesuai syariat.
 
-Manfaat:
+##### Manfaat ICMT
 
 - Menciptakan lingkungan online yang aman dan sesuai dengan nilai-nilai Islam.
 - Membantu platform digital dalam mengelola konten keislaman secara efektif.
 - Mendukung upaya counter-narrative terhadap ekstremisme online.
 
+##### Alur Kerja ICMT
+
+```mermaid
+graph TD
+    A[Input: Konten digital] --> B[Proses: Analisis teks & gambar]
+    A --> C[Input: Standar moderasi syariah]
+    B --> D[Proses: Klasifikasi tema Islam]
+    C --> D
+    D --> E[Proses: Deteksi konten sensitif]
+    E --> F[Proses: Analisis sentimen Islam]
+    F --> G[Proses: Penilaian kesesuaian syariah]
+    G --> H[Output: Keputusan moderasi otomatis]
+    G --> I[Output: Laporan analisis konten]
+    G --> J[Output: Rekomendasi perbaikan konten]
+    F --> K[Output: Tren sentimen komunitas]
+```
+
+##### Narasi Penggunaan ICMT
+
+Platform media sosial IslamConnect menghadapi tantangan dalam memoderasi konten user-generated yang masif. Untuk mengatasi ini, mereka mengimplementasikan ICMT.
+
+ICMT menggunakan AI untuk menganalisis teks, gambar, dan video yang diunggah pengguna. Sistem ini mampu mendeteksi konten yang berpotensi melanggar nilai-nilai Islam atau menyebarkan ekstremisme, sambil tetap mempertimbangkan konteks dan nuansa bahasa.
+
+Ketika konten mencurigakan terdeteksi, ICMT menandainya untuk review manual oleh tim moderasi. Sistem juga memberikan rekomendasi tindakan berdasarkan preseden dan pedoman komunitas.
+
+Selain moderasi reaktif, ICMT juga membantu dalam upaya proaktif. Sistem mengidentifikasi tren topik positif dan mendorong diskusi yang konstruktif di kalangan pengguna.
+
+Implementasi ICMT membantu IslamConnect menciptakan lingkungan online yang aman dan edukatif bagi komunitas Muslim, meningkatkan kualitas interaksi dan pertukaran pengetahuan di platform.
+
 #### 4.2.8. Islamic FinTech Ecosystem (IFE)
 
-Deskripsi:
+##### Deskripsi IFE
+
 IFE adalah ekosistem fintech syariah terintegrasi yang menghubungkan berbagai layanan keuangan Islam dalam satu platform.
 
-Fitur utama:
+##### Fitur utama IFE
 
 - Integrasi berbagai layanan keuangan syariah (perbankan, asuransi, investasi).
 - KYC (Know Your Customer) terpadu berbasis AI untuk verifikasi syariah.
 - Robo-advisor syariah untuk manajemen portofolio sesuai prinsip Islam.
 - Marketplace produk keuangan syariah dengan rekomendasi personal.
 
-Manfaat:
+##### Manfaat IFE
 
 - Meningkatkan inklusi keuangan syariah melalui aksesibilitas digital.
 - Mempercepat inovasi dalam industri keuangan Islam.
 - Memfasilitasi pertumbuhan ekonomi syariah melalui integrasi layanan.
 
+##### Alur Kerja IFE
+
+```mermaid
+graph TD
+    A[Input: Data pengguna] --> B[Proses: KYC syariah]
+    A --> C[Input: Katalog layanan keuangan Islam]
+    B --> D[Proses: Analisis kebutuhan finansial]
+    C --> D
+    D --> E[Proses: Matching produk syariah]
+    E --> F[Proses: Robo-advisory syariah]
+    F --> G[Proses: Integrasi multi-layanan]
+    G --> H[Output: Portofolio keuangan syariah personal]
+    G --> I[Output: Dashboard keuangan Islam terpadu]
+    G --> J[Output: Rekomendasi produk & strategi]
+    F --> K[Output: Laporan kinerja investasi syariah]
+```
+
+##### Narasi Penggunaan IFE
+
+Bank Syariah Nusantara (BSN) mengadopsi IFE untuk memperluas jangkauan layanan keuangan syariahnya. IFE mengintegrasikan berbagai layanan finansial Islam dalam satu platform digital yang komprehensif.
+
+Melalui IFE, nasabah BSN dapat mengakses layanan perbankan, asuransi, dan investasi syariah dari berbagai provider dalam satu aplikasi. Sistem KYC terpadu berbasis AI memungkinkan onboarding yang cepat dan aman untuk semua layanan.
+
+Fitur unggulan IFE adalah robo-advisor syariah, yang memberikan rekomendasi portofolio investasi sesuai profil risiko nasabah dan prinsip syariah. Sistem juga menyediakan marketplace produk keuangan syariah dengan rekomendasi personal berbasis AI.
+
+Implementasi IFE memungkinkan BSN untuk menawarkan pengalaman perbankan digital yang komprehensif dan sesuai syariah, meningkatkan inklusi keuangan dan literasi finansial Islam di masyarakat.
+
 #### 4.2.9. Halal Travel Companion (HTC)
 
-Deskripsi:
+##### Deskripsi HTC
+
 HTC adalah aplikasi mobile AI-powered yang membantu Muslim dalam merencanakan dan menjalani perjalanan sesuai dengan prinsip syariah.
 
-Fitur utama:
+##### Fitur utama HTC
 
 - Rekomendasi rute perjalanan halal dengan mempertimbangkan waktu sholat dan ketersediaan fasilitas halal.
 - Penunjuk arah kiblat AR dan pengingat waktu sholat kontekstual.
 - Database restoran dan akomodasi halal dengan review komunitas.
 - Panduan lokal untuk praktik keagamaan di berbagai destinasi.
 
-Manfaat:
+##### Manfaat HTC
 
 - Memudahkan Muslim dalam menjaga praktik keagamaan selama bepergian.
 - Mendukung pertumbuhan industri pariwisata halal.
 - Meningkatkan pengalaman perjalanan Muslim dengan informasi kontekstual.
 
+##### Alur Kerja HTC
+
+```mermaid
+graph TD
+    A[Input: Preferensi traveler] --> B[Proses: Analisis profil perjalanan]
+    A --> C[Input: Database fasilitas halal global]
+    B --> D[Proses: Perencanaan rute syariah-compliant]
+    C --> D
+    D --> E[Proses: Identifikasi & booking fasilitas halal]
+    E --> F[Proses: Generasi jadwal ibadah kontekstual]
+    F --> G[Proses: Integrasi informasi lokal islami]
+    G --> H[Output: Itinerary perjalanan halal terperinci]
+    G --> I[Output: Peta interaktif fasilitas Muslim-friendly]
+    G --> J[Output: Panduan budaya & etika Islam lokal]
+    F --> K[Output: Pengingat waktu sholat & arah kiblat AR]
+```
+
+##### Narasi Penggunaan HTC
+
+Keluarga Pak Ridwan merencanakan perjalanan ke Eropa dan menghadapi tantangan dalam memastikan ketersediaan fasilitas halal selama perjalanan. Mereka menggunakan aplikasi HTC untuk membantu perencanaan dan pelaksanaan perjalanan mereka.
+
+HTC menyusun itinerary yang mengoptimalkan rute perjalanan dengan mempertimbangkan waktu sholat dan ketersediaan restoran serta akomodasi halal. Selama perjalanan, aplikasi memberikan notifikasi waktu sholat dan arah kiblat menggunakan teknologi AR.
+
+Fitur pencarian HTC membantu keluarga Pak Ridwan menemukan masjid terdekat dan restoran halal yang telah diverifikasi oleh komunitas pengguna. Aplikasi juga menyediakan panduan singkat tentang etika dan praktik Islam di setiap negara yang dikunjungi.
+
+Dengan bantuan HTC, keluarga Pak Ridwan dapat menikmati perjalanan mereka tanpa khawatir tentang pemenuhan kewajiban agama dan kebutuhan halal, meningkatkan kenyamanan dan kualitas pengalaman wisata mereka.
+
 #### 4.2.10. Islamic Scholarly Network (ISN)
 
-Deskripsi:
+##### Deskripsi ISN
+
 ISN adalah platform kolaborasi digital untuk ulama, peneliti, dan cendekiawan Muslim, memfasilitasi pertukaran pengetahuan dan riset kolaboratif.
 
-Fitur utama:
+##### Fitur utama ISN
 
 - Sistem manajemen referensi Islam terintegrasi dengan AL 'ILLM.
 - Tools kolaborasi untuk penulisan dan peer review.
 - Analytics untuk tracking impact dan sitasi karya ilmiah Islam.
 - Marketplace untuk proyek riset Islam dan crowdfunding akademik.
 
-Manfaat:
+##### Manfaat ISN
 
 - Mempercepat produksi dan diseminasi pengetahuan Islam kontemporer.
 - Memfasilitasi kolaborasi lintas disiplin dan geografis dalam studi Islam.
 - Meningkatkan visibilitas dan impact riset Islam global.
 
+##### Alur Kerja ISN
+
+```mermaid
+graph TD
+    A[Input: Karya ilmiah Islam] --> B[Proses: Analisis konten & klasifikasi]
+    A --> C[Input: Profil peneliti Muslim]
+    B --> D[Proses: Ekstraksi kata kunci & topik]
+    C --> D
+    D --> E[Proses: Analisis jaringan kolaborasi]
+    E --> F[Proses: Tracking sitasi & impact]
+    F --> G[Proses: Rekomendasi kolaborasi]
+    G --> H[Output: Visualisasi jaringan penelitian Islam]
+    G --> I[Output: Laporan metrik impact penelitian]
+    G --> J[Output: Saran kolaborasi & funding]
+    F --> K[Output: Tren riset Islam global]
+```
+
+##### Narasi Penggunaan ISN
+
+Dr. Aishah, seorang peneliti di bidang ekonomi Islam, menggunakan ISN untuk memperluas jangkauan penelitiannya dan berkolaborasi dengan scholars internasional.
+
+Melalui ISN, Dr. Aishah dapat mengakses database komprehensif literatur Islam, termasuk manuskrip langka yang telah didigitalisasi. Sistem manajemen referensi terintegrasi memudahkan organisasi dan sitasi sumber dalam penelitiannya.
+
+Fitur analitik ISN membantu Dr. Aishah mengidentifikasi tren penelitian terkini dalam ekonomi Islam dan menemukan potential research gaps. Platform ini juga memfasilitasi peer review dan kolaborasi lintas institusi secara efisien.
+
+Dr. Aishah memanfaatkan fitur crowdfunding akademik ISN untuk mendanai proyek penelitiannya tentang model keuangan mikro syariah. Hasil penelitiannya kemudian dipublikasikan melalui ISN, mendapatkan visibilitas global dan memicu diskusi produktif di kalangan akademisi dan praktisi ekonomi Islam.
+
+ISN memungkinkan Dr. Aishah dan scholars Muslim lainnya untuk berkontribusi secara signifikan pada perkembangan ilmu pengetahuan Islam kontemporer, menjembatani kesenjangan antara tradisi keilmuan klasik dan modern.
+
 #### 4.2.11. Islamic Bioethics Decision Support System (IBDSS)
 
-Deskripsi:
+##### Deskripsi IBDSS
+
 IBDSS adalah sistem pendukung keputusan berbasis AI untuk isu-isu bioetika dalam konteks Islam, membantu profesional medis dan pasien dalam menghadapi dilema etis terkait kesehatan.
 
-Fitur utama:
+##### Fitur utama IBDSS
 
 - Database komprehensif fatwa dan pendapat ulama terkait bioetika.
 - Analisis kasus berbasis AI dengan mempertimbangkan konteks medis dan syariah.
 - Simulasi skenario untuk edukasi dan pelatihan etika medis Islam.
 - Platform konsultasi yang menghubungkan profesional medis dengan ahli syariah.
 
-Manfaat:
+##### Manfaat IBDSS
 
 - Memfasilitasi pengambilan keputusan etis dalam praktik medis modern.
 - Meningkatkan pemahaman tentang bioetika Islam di kalangan profesional kesehatan.
 - Menjembatani gap antara kemajuan teknologi medis dan prinsip-prinsip Islam.
 
+##### Alur Kerja IBDSS
+
+```mermaid
+graph TD
+    A[Input: Kasus medis] --> B[Proses: Analisis kasus berbasis AI]
+    A --> C[Input: Database fatwa bioetika]
+    B --> D[Proses: Ekstraksi prinsip syariah relevan]
+    C --> D
+    D --> E[Proses: Simulasi skenario etis]
+    E --> F[Proses: Konsultasi dengan panel ulama virtual]
+    F --> G[Proses: Sintesis rekomendasi]
+    G --> H[Output: Laporan analisis etis terperinci]
+    G --> I[Output: Rekomendasi tindakan berbasis syariah]
+    G --> J[Output: Referensi fatwa & dalil terkait]
+    F --> K[Output: Ringkasan diskusi panel ulama]
+```
+
+##### Narasi Penggunaan IBDSS
+
+Dr. Fatima, seorang dokter Muslim di rumah sakit umum, menghadapi dilema etis terkait prosedur transplantasi organ. Ia menggunakan IBDSS untuk mendapatkan panduan yang komprehensif.
+
+IBDSS menganalisis kasus tersebut, mempertimbangkan berbagai aspek medis dan syariah. Sistem ini menyajikan ringkasan fatwa terkini dari berbagai otoritas Islam global, disertai dengan analisis implikasi etis dan medis.
+
+Dr. Fatima dapat menelusuri referensi Al-Quran, Hadits, dan literatur fiqh kontemporer yang relevan dengan kasus tersebut. IBDSS juga menyediakan studi kasus serupa dari berbagai negara Muslim sebagai bahan pertimbangan.
+
+Dengan informasi yang disediakan IBDSS, Dr. Fatima dapat berdiskusi lebih informatif dengan pasien dan keluarganya, memastikan keputusan yang diambil selaras dengan prinsip Islam dan etika medis. IBDSS membantu menjembatani gap antara perkembangan teknologi medis dan prinsip-prinsip Islam.
+
 #### 4.2.12. Islamic Environmental Stewardship Platform (IESP)
 
-Deskripsi:
+##### Deskripsi IESP
+
 IESP adalah platform berbasis AI yang mengintegrasikan prinsip-prinsip Islam dengan praktik pelestarian lingkungan dan pembangunan berkelanjutan.
 
-Fitur utama:
+##### Fitur utama IESP
 
 - Sistem monitoring lingkungan real-time dengan analisis AI.
 - Rekomendasi kebijakan lingkungan berbasis syariah.
 - Marketplace untuk produk dan layanan ramah lingkungan yang sesuai syariah.
 - Kampanye edukasi adaptif tentang tanggung jawab lingkungan dalam Islam.
 
-Manfaat:
+##### Manfaat:
 
 - Mendorong kesadaran dan aksi lingkungan dalam komunitas Muslim.
 - Memfasilitasi integrasi prinsip Islam dalam kebijakan lingkungan.
 - Mendukung pengembangan ekonomi hijau yang sesuai syariah.
 
+##### Alur Kerja IESP
+
+```mermaid
+graph TD
+    A[Input: Data lingkungan] --> B[Proses: Analisis dampak lingkungan]
+    A --> C[Input: Prinsip konservasi Islam]
+    B --> D[Proses: Pemetaan isu lingkungan dengan ajaran Islam]
+    C --> D
+    D --> E[Proses: Generasi rekomendasi kebijakan syariah]
+    E --> F[Proses: Simulasi dampak kebijakan]
+    F --> G[Proses: Kampanye edukasi adaptif]
+    G --> H[Output: Laporan kebijakan lingkungan Islami]
+    G --> I[Output: Dashboard monitoring lingkungan]
+    G --> J[Output: Materi edukasi kontekstual]
+    F --> K[Output: Proyeksi dampak jangka panjang]
+```
+
+##### Narasi Penggunaan IESP
+
+Kementerian Lingkungan Hidup negara X mengimplementasikan IESP untuk mengintegrasikan nilai-nilai Islam dalam kebijakan lingkungan. Platform ini menggabungkan data lingkungan real-time dengan prinsip-prinsip konservasi Islam.
+
+IESP menyediakan dashboard yang menampilkan indikator lingkungan kunci, diinterpretasikan dalam konteks maqasid syariah. Sistem ini menganalisis dampak kebijakan lingkungan dari perspektif Islam, mempertimbangkan konsep seperti khalifah dan amanah.
+
+Fitur AI IESP membantu dalam perumusan kebijakan, menyarankan solusi yang selaras dengan prinsip Islam dan ilmu lingkungan modern. Platform ini juga memfasilitasi edukasi publik tentang tanggung jawab lingkungan dalam Islam melalui kampanye yang dipersonalisasi.
+
+Implementasi IESP membantu meningkatkan kesadaran lingkungan di kalangan masyarakat Muslim, mendorong partisipasi aktif dalam konservasi alam sebagai bentuk ibadah.
+
 #### 4.2.13. Islamic Conflict Resolution Assistant (ICRA)
 
-Deskripsi:
+##### Deskripsi ICRA
+
 ICRA adalah sistem AI yang membantu dalam resolusi konflik dan mediasi berdasarkan prinsip-prinsip Islam dan hukum syariah.
 
-Fitur utama:
+##### Fitur utama ICRA
 
 - Analisis konflik multi-faktor dengan pertimbangan konteks budaya dan agama.
 - Rekomendasi strategi resolusi konflik berbasis AI sesuai dengan syariah.
 - Simulasi negosiasi dan mediasi untuk pelatihan.
 - Platform mediasi online dengan dukungan AI untuk kasus-kasus ringan.
 
-Manfaat:
+##### Manfaat ICRA
 
 - Meningkatkan efektivitas resolusi konflik dalam komunitas Muslim.
 - Mempromosikan perdamaian dan harmoni sosial melalui pendekatan Islam.
 - Mengurangi beban sistem peradilan formal melalui mediasi alternatif.
 
+##### Alur Kerja ICRA
+
+```mermaid
+graph TD
+    A[Input: Deskripsi konflik] --> B[Proses: Analisis konflik multi-faktor]
+    A --> C[Input: Database resolusi konflik Islam]
+    B --> D[Proses: Identifikasi prinsip Islam relevan]
+    C --> D
+    D --> E[Proses: Generasi strategi resolusi]
+    E --> F[Proses: Simulasi negosiasi berbasis AI]
+    F --> G[Proses: Rekomendasi pendekatan mediasi]
+    G --> H[Output: Laporan analisis konflik]
+    G --> I[Output: Strategi resolusi berbasis syariah]
+    G --> J[Output: Panduan langkah-langkah mediasi]
+    F --> K[Output: Skenario hasil potensial]
+```
+
+##### Narasi Penggunaan ICRA
+
+Pengadilan Agama di kota Y mengadopsi ICRA untuk membantu proses mediasi dalam kasus-kasus perselisihan keluarga. Hakim Zainab menggunakan sistem ini untuk menangani kasus perceraian yang kompleks.
+
+ICRA menganalisis detail kasus, termasuk riwayat pernikahan, aset bersama, dan isu pengasuhan anak. Sistem ini menyajikan ringkasan prinsip-prinsip Islam terkait perceraian dan hak-hak pasangan, disertai dengan referensi dari berbagai mazhab fiqh.
+
+Berdasarkan analisis AI, ICRA menyarankan pendekatan mediasi yang sesuai dengan karakteristik kasus. Sistem ini juga menyediakan simulasi berbagai skenario penyelesaian, membantu pihak yang berselisih memahami implikasi keputusan mereka.
+
+Hakim Zainab menggunakan insight dari ICRA untuk memfasilitasi dialog yang konstruktif antara pasangan, mengarahkan mereka pada solusi yang adil dan sesuai syariah. ICRA membantu meningkatkan efisiensi proses mediasi dan mendorong penyelesaian yang lebih harmonis.
+
 #### 4.2.14. Islamic Digital Governance Framework (IDGF)
 
-Deskripsi:
+##### Deskripsi IDGF
+
 IDGF adalah kerangka kerja berbasis AI untuk tata kelola digital yang sesuai dengan prinsip-prinsip Islam, ditujukan untuk lembaga dan organisasi Islam.
 
-Fitur utama:
+##### Fitur utama IDGF
 
 - Sistem audit otomatis untuk kepatuhan syariah dalam operasi digital.
 - AI-powered risk assessment untuk keamanan data dan privasi.
 - Dashboard tata kelola yang mengintegrasikan metrik syariah dan operasional.
 - Modul pelatihan adaptif untuk kepemimpinan Islam di era digital.
 
-Manfaat:
+##### Manfaat IDGF
 
 - Meningkatkan transparansi dan akuntabilitas dalam organisasi Islam.
 - Memastikan kepatuhan terhadap prinsip syariah dalam operasi digital.
 - Meningkatkan efisiensi dan efektivitas tata kelola lembaga Islam.
 
+##### Alur Kerja IDGF
+
+```mermaid
+graph TD
+    A[Input: Data operasional organisasi] --> B[Proses: Audit otomatis kepatuhan syariah]
+    A --> C[Input: Standar tata kelola Islam]
+    B --> D[Proses: Analisis risiko governance]
+    C --> D
+    D --> E[Proses: Evaluasi transparansi & akuntabilitas]
+    E --> F[Proses: Generasi rekomendasi perbaikan]
+    F --> G[Proses: Simulasi implementasi kebijakan]
+    G --> H[Output: Laporan tata kelola komprehensif]
+    G --> I[Output: Dashboard kinerja governance]
+    G --> J[Output: Roadmap perbaikan tata kelola]
+    F --> K[Output: Peringatan dini risiko governance]
+```
+
+##### Narasi Penggunaan IDGF
+
+Dewan Syariah Nasional (DSN) mengimplementasikan IDGF untuk meningkatkan tata kelola lembaga-lembaga Islam di era digital. Platform ini menyediakan kerangka kerja komprehensif yang mengintegrasikan prinsip-prinsip syariah dengan praktik tata kelola modern.
+
+IDGF memfasilitasi audit otomatis kepatuhan syariah dalam operasional digital lembaga. Sistem ini menganalisis berbagai aspek, mulai dari manajemen data hingga keamanan siber, dalam perspektif maqasid syariah.
+
+Modul pelatihan adaptif IDGF membantu pemimpin lembaga Islam memahami tantangan governance di era digital. Platform ini juga menyediakan dashboard yang menampilkan metrik kinerja kunci, termasuk indikator kepatuhan syariah dan efisiensi operasional.
+
+Implementasi IDGF membantu lembaga-lembaga Islam meningkatkan transparansi, akuntabilitas, dan efektivitas operasional mereka, sekaligus memastikan kepatuhan terhadap prinsip-prinsip syariah dalam lingkungan digital.
+
 #### 4.2.15. Islamic Social Credit System (ISCS)
 
-Deskripsi:
+##### Deskripsi ISCS
+
 ISCS adalah sistem penilaian kredit sosial berbasis AI yang mengintegrasikan nilai-nilai Islam, dirancang untuk mendorong perilaku positif dalam masyarakat Muslim tanpa mengorbankan privasi dan kebebasan individu.
 
-Fitur utama:
+##### Fitur utama ISCS
 
 - Penilaian multidimensi yang mencakup aspek spiritual, sosial, dan ekonomi.
 - Mekanisme reward berbasis blockchain untuk tindakan sosial positif.
 - Sistem rekomendasi personalisasi untuk peningkatan diri sesuai nilai Islam.
 - Integrasi dengan layanan komunitas dan program pemberdayaan masyarakat.
 
-Manfaat:
+##### Manfaat ISCS
 
 - Mendorong perilaku prososial dan ketaatan pada nilai-nilai Islam.
 - Memfasilitasi pembangunan modal sosial dalam komunitas Muslim.
 - Menyediakan alternatif etis terhadap sistem kredit sosial konvensional.
+
+##### Alur Kerja ISCS
+
+```mermaid
+graph LR
+    A[Input: Data perilaku individu] --> B[Proses: Analisis multi-dimensi perilaku]
+    A --> C[Input: Nilai-nilai & etika Islam]
+    B --> D[Proses: Penilaian kontribusi sosial-spiritual]
+    C --> D
+    D --> E[Proses: Kalkulasi skor kredit sosial Islami]
+    E --> F[Proses: Generasi rekomendasi pengembangan diri]
+    F --> G[Proses: Integrasi dengan layanan komunitas]
+    G --> H[Output: Profil kredit sosial Islami personal]
+    G --> I[Output: Rekomendasi kegiatan & ibadah]
+    G --> J[Output: Peluang kontribusi komunitas]
+    F --> K[Output: Laporan perkembangan spiritual]
+```
+
+##### Narasi Penggunaan ISCS
+
+Koperasi Syariah Makmur menerapkan ISCS untuk mendorong perilaku positif di kalangan anggotanya dan meningkatkan kohesi sosial. Sistem ini dirancang dengan mempertimbangkan nilai-nilai Islam dan privasi individu.
+
+ISCS menilai kontribusi anggota terhadap komunitas berdasarkan berbagai aspek, seperti partisipasi dalam kegiatan sosial, ketepatan waktu dalam pembayaran zakat, dan keterlibatan dalam program pendidikan Islam. Penilaian ini tidak bersifat punitif, melainkan sebagai motivasi untuk perbaikan diri.
+
+Anggota dengan skor tinggi mendapatkan akses ke berbagai manfaat, seperti peningkatan limit pembiayaan atau prioritas dalam program pemberdayaan ekonomi. ISCS juga menyediakan rekomendasi personal untuk peningkatan diri sesuai dengan nilai-nilai Islam.
+
+Implementasi ISCS membantu Koperasi Syariah Makmur membangun komunitas yang lebih solid dan bertanggung jawab, meningkatkan kesejahteraan kolektif anggotanya sesuai dengan prinsip-prinsip ekonomi Islam.
 
 Setiap proyek turunan ini dirancang untuk memanfaatkan kemampuan inti AL 'ILLM sambil menyediakan solusi spesifik untuk berbagai sektor dalam ekosistem Islam. Bersama-sama, proyek-proyek ini membentuk suite komprehensif aplikasi AI Islam yang berpotensi mentransformasi berbagai aspek kehidupan Muslim dan industri halal global.
 
@@ -4573,7 +4992,7 @@ AL 'ILLM menyusun kurikulum belajar yang disesuaikan dengan tingkat pengetahuan,
 
 *in progress*
 
-### E. Glossarium Istilah Teknis
+### E. Glosarium Istilah Teknis
 
 *in progress*
 
