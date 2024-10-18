@@ -87,3 +87,5 @@ Tahapan Pengembangan AL ILLM
 | 17. Crowdsourcing untuk Validasi | Melibatkan komunitas dalam validasi model | Model teruji, platform crowdsourcing | Feedback komunitas dan validasi skala besar | - Jumlah partisipan<br>- Tingkat persetujuan komunitas |
 | 18. LLM Islami Teroptimasi | Finalisasi model berdasarkan semua input dan validasi | Semua feedback dan hasil optimasi | Model AL ILLM final | - Performa overall pada tugas-tugas Islam<br>- Tingkat adopsi oleh komunitas |
 | 19. Deployment & Continuous Learning | Mengimplementasikan model dan terus memperbarui | Model final, infrastruktur deployment | Sistem AL ILLM yang beroperasi dan berkembang | - Uptime sistem<br>- Frekuensi update<br>- Metrik kepuasan pengguna jangka panjang |
+
+![tahapan-training-aL-ILLM](https://github.com/user-attachments/assets/75d050dc-6319-47ce-a202-8d71061bf72a)
