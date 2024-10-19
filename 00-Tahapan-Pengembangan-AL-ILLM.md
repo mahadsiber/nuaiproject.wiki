@@ -2,6 +2,8 @@
 
 ## Diagram
 
+[View full page](https://www.mermaidchart.com/raw/4034e469-0af2-452d-bcb0-7fadbc4cb9c5?theme=light&version=v0.1&format=svg)
+
 ```mermaid
 graph TD
     %% Main Nodes
