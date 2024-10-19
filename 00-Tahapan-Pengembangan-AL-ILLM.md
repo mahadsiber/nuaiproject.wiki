@@ -1,5 +1,7 @@
 # Tahapan Pengembangan AL ILLM (Artificial Intelligence Islamic Large Language Model)
 
+## Diagram
+
 ```mermaid
 graph TD
     %% Main Nodes
@@ -88,6 +90,8 @@ graph TD
     style T fill:#9edae5,stroke:#333;
 ```
 
+## Tabel 
+
 | No | Tahap | Deskripsi | Input | Pekerjaan | Output | Indikator Capaian |
 |----|-------|-----------|-------|-----------|--------|-------------------|
 | 1 | Pre-trained General LLM | Tahap ini melibatkan inisialisasi proyek dengan model bahasa besar (LLM) yang telah dilatih sebelumnya sebagai dasar untuk AL ILLM. | - Model LLM umum (misalnya GPT-3, BERT, atau T5)<br>- Dokumentasi teknis model yang dipilih | - AI Engineer:<br>  - Mengunduh dan menginstal model LLM yang dipilih<br>  - Menyiapkan lingkungan komputasi yang sesuai (GPU, memori, storage)<br>  - Melakukan tes awal untuk memastikan model berfungsi dengan benar | - Model LLM dasar yang siap untuk fine-tuning<br>- Laporan performa baseline model | - Perplexity score baseline pada dataset umum<br>- Kemampuan pemahaman bahasa umum (diukur dengan benchmark standar seperti GLUE)<br>- Waktu inferensi dan kebutuhan komputasi |
@@ -110,49 +114,51 @@ graph TD
 | 18 | LLM Islami Teroptimasi | Finalisasi model berdasarkan semua input, validasi, dan optimasi yang telah dilakukan. | - Semua feedback dan hasil optimasi dari tahap-tahap sebelumnya<br>- Resources komputasi untuk pelatihan final<br>- Kriteria performa dan etika yang telah ditetapkan | - AI Engineer:<br>  - Mengintegrasikan semua perbaikan dan optimasi ke dalam model final<br>  - Melakukan pelatihan ulang atau fine-tuning terakhir<br>- Ahli Islam:<br>  - Melakukan review final terhadap kapabilitas dan output model<br>  - Memberikan "seal of approval" dari perspektif Islam | - Model AL ILLM final yang siap untuk deployment<br>- Dokumentasi komprehensif model, termasuk kemampuan dan batasan<br>- Rekomendasi untuk penggunaan dan pengembangan lebih lanjut | - Performa overall pada tugas-tugas Islam (harus melampaui semua benchmark sebelumnya)<br>- Tingkat adopsi oleh komunitas akademik dan praktisi Islam<br>- Kepatuhan 100% terhadap standar etika yang ditetapkan<br>- Stabilitas dan konsistensi performa dalam berbagai skenario penggunaan |
 | 19 | Deployment & Continuous Learning | Mengimplementasikan model ke dalam produksi dan memastikan pembelajaran berkelanjutan dari interaksi pengguna. | - Model AL ILLM final<br>- Infrastruktur deployment (cloud, on-premise, atau hybrid)<br>- Sistem monitoring dan feedback loop | - DevOps Engineer:<br>  - Menyiapkan infrastruktur untuk deployment skala besar<br>  - Mengimplementasikan sistem monitoring dan alerting<br>- AI Engineer:<br>  - Mengembangkan mekanisme untuk continuous learning<br>  - Melakukan update dan perbaikan model secara berkala | - Sistem AL ILLM yang beroperasi dan dapat diakses publik<br>- Dashboard monitoring performa real-time<br>- Mekanisme untuk update model secara reguler | - Uptime sistem (target: 99.99% availability)<br>- Latency respons (target: <500ms untuk query standar)<br>- Frekuensi update (minimal bulanan untuk perbaikan minor)<br>- Metrik kepuasan pengguna jangka panjang (Net Promoter Score >50)<br>- Peningkatan performa model over time melalui continuous learning |
 
-## 1. Pre-trained General LLM
+## Uraian
 
-### Deskripsi
+### 1. Pre-trained General LLM
+
+#### Deskripsi
 
 Tahap ini melibatkan inisialisasi proyek dengan model bahasa besar (LLM) yang telah dilatih sebelumnya sebagai dasar untuk AL ILLM.
 
-### Input
+#### Input
 
 - Model LLM umum (misalnya GPT-3, BERT, atau T5)
 - Dokumentasi teknis model yang dipilih
 
-### Pekerjaan
+#### Pekerjaan
 
 - AI Engineer:
   - Mengunduh dan menginstal model LLM yang dipilih
   - Menyiapkan lingkungan komputasi yang sesuai (GPU, memori, storage)
   - Melakukan tes awal untuk memastikan model berfungsi dengan benar
 
-### Output
+#### Output
 
 - Model LLM dasar yang siap untuk fine-tuning
 - Laporan performa baseline model
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Perplexity score baseline pada dataset umum
 - Kemampuan pemahaman bahasa umum (diukur dengan benchmark standar seperti GLUE)
 - Waktu inferensi dan kebutuhan komputasi
 
-## 2. Data Collection & Preparation
+### 2. Data Collection & Preparation
 
-### Deskripsi
+#### Deskripsi
 
 Mengumpulkan dan mempersiapkan dataset komprehensif dari berbagai sumber Islam untuk melatih model.
 
-### Input
+#### Input
 
 - Sumber teks Islam (Al-Quran, Hadits, tafsir)
 - Naskah kuno Islam
 - Kitab-kitab ulama klasik dan kontemporer
 - Fatwa dan keputusan hukum Islam
 
-### Pekerjaan
+#### Pekerjaan
 
 - Data Scientist:
   - Mengidentifikasi dan mengakses sumber-sumber data yang relevan
@@ -164,30 +170,30 @@ Mengumpulkan dan mempersiapkan dataset komprehensif dari berbagai sumber Islam u
 - Ahli Bahasa:
   - Membantu dalam transliterasi dan terjemahan jika diperlukan
 
-### Output
+#### Output
 
 - Corpus data Islam yang terorganisir dan terdokumentasi
 - Metadata untuk setiap sumber (termasuk otoritas, periode, dan konteks)
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Jumlah dokumen yang dikumpulkan (target: >1 juta dokumen)
 - Keragaman sumber (mencakup minimal 5 mazhab utama)
 - Keragaman bahasa (minimal mencakup Arab, Inggris, dan 3 bahasa Muslim lainnya)
 - Persentase digitalisasi naskah kuno (target: >90% dari naskah yang diidentifikasi)
 
-## 3. Preprocessing & Cleaning
+### 3. Preprocessing & Cleaning
 
-### Deskripsi
+#### Deskripsi
 
 Membersihkan dan memformat data yang telah dikumpulkan untuk memastikan kualitas input pelatihan.
 
-### Input
+#### Input
 
 - Corpus data mentah dari tahap sebelumnya
 - Standar format dan kebersihan data yang telah ditetapkan
 
-### Pekerjaan
+#### Pekerjaan
 
 - Data Engineer:
   - Mengembangkan dan menerapkan pipeline pembersihan data
@@ -197,31 +203,31 @@ Membersihkan dan memformat data yang telah dikumpulkan untuk memastikan kualitas
   - Memastikan akurasi transliterasi, terutama untuk teks Arab
   - Memeriksa konsistensi penggunaan istilah dan frasa kunci
 
-### Output
+#### Output
 
 - Dataset bersih dan terformat yang siap untuk pelatihan
 - Dokumentasi proses pembersihan dan standarisasi
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Akurasi transliterasi (target: >99% akurat berdasarkan sampel)
 - Konsistensi format (100% dokumen mengikuti standar yang ditetapkan)
 - Persentase pengurangan noise data (target: <1% data yang tidak relevan)
 - Waktu yang dibutuhkan untuk preprocessing (efisiensi proses)
 
-## 4. Fine-tuning dengan Corpus Islami
+### 4. Fine-tuning dengan Corpus Islami
 
-### Deskripsi
+#### Deskripsi
 
 Melatih model LLM dasar dengan corpus Islam yang telah disiapkan untuk menghasilkan model yang lebih spesifik terhadap konten Islami.
 
-### Input
+#### Input
 
 - Model LLM dasar dari tahap 1
 - Corpus Islam bersih dan terformat dari tahap 3
 - Infrastruktur komputasi untuk pelatihan (cluster GPU/TPU)
 
-### Pekerjaan
+#### Pekerjaan
 
 - AI Engineer:
   - Menyiapkan script dan konfigurasi untuk fine-tuning
@@ -231,31 +237,31 @@ Melatih model LLM dasar dengan corpus Islam yang telah disiapkan untuk menghasil
   - Memberikan input tentang prioritas topik dan konsep dalam pelatihan
   - Memastikan relevansi output model selama proses fine-tuning
 
-### Output
+#### Output
 
 - Model AL ILLM yang telah di-fine-tune
 - Log pelatihan dan metrik performa
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Perplexity score pada domain Islam (target: 20% lebih baik dari baseline)
 - Akurasi dalam tugas-tugas spesifik Islam (misalnya, klasifikasi hadits)
 - Waktu konvergensi pelatihan
 - Peningkatan performa pada benchmark Islam khusus
 
-## 5. Penyusunan Ontologi Fondasional
+### 5. Penyusunan Ontologi Fondasional
 
-### Deskripsi
+#### Deskripsi
 
 Membangun struktur pengetahuan Islam yang komprehensif untuk memandu dan mengorganisir pemahaman model.
 
-### Input
+#### Input
 
 - Corpus Islam yang telah diproses
 - Input dari panel ulama dan ahli Islam
 - Ontologi Islam yang sudah ada (jika tersedia)
 
-### Pekerjaan
+#### Pekerjaan
 
 - Ontologist:
   - Mengidentifikasi konsep-konsep kunci dalam Islam
@@ -265,31 +271,31 @@ Membangun struktur pengetahuan Islam yang komprehensif untuk memandu dan mengorg
   - Memberikan validasi terhadap struktur ontologi
   - Memastikan keakuratan representasi konsep Islam
 
-### Output
+#### Output
 
 - Ontologi Islam yang komprehensif dalam format standar (misalnya OWL)
 - Dokumentasi ontologi termasuk definisi dan relasi
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Cakupan konsep Islam (target: >95% konsep utama tercakup)
 - Validasi oleh panel ulama (target: >90% persetujuan)
 - Konsistensi internal ontologi (tidak ada kontradiksi)
 - Kemampuan untuk menjawab pertanyaan kompetensi ontologi
 
-## 6. HRLF dengan Umpan Balik Ulama
+### 6. HRLF dengan Umpan Balik Ulama
 
-### Deskripsi
+#### Deskripsi
 
 Menyempurnakan model dengan panduan langsung dari ulama menggunakan teknik Human-in-the-Loop Reinforcement Learning.
 
-### Input
+#### Input
 
 - Model fine-tuned dari tahap 4
 - Panel ulama dari berbagai latar belakang
 - Set pertanyaan dan skenario untuk evaluasi model
 
-### Pekerjaan
+#### Pekerjaan
 
 - AI Engineer:
   - Mengimplementasikan sistem HRLF
@@ -298,31 +304,31 @@ Menyempurnakan model dengan panduan langsung dari ulama menggunakan teknik Human
   - Memberikan feedback terhadap output model
   - Menilai keakuratan dan kesesuaian jawaban model
 
-### Output
+#### Output
 
 - Model yang dioptimalkan sesuai perspektif ulama
 - Dataset feedback ulama untuk pembelajaran berkelanjutan
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Tingkat persetujuan ulama terhadap output model (target: >85%)
 - Peningkatan akurasi dalam menjawab pertanyaan fiqh
 - Konsistensi jawaban model dengan prinsip-prinsip Islam
 - Jumlah iterasi HRLF yang diperlukan untuk mencapai konvergensi
 
-## 7. Instruction-based Learning dengan Usul al-Fiqh
+### 7. Instruction-based Learning dengan Usul al-Fiqh
 
-### Deskripsi
+#### Deskripsi
 
 Mengintegrasikan prinsip-prinsip Usul al-Fiqh (metodologi hukum Islam) ke dalam proses pembelajaran model.
 
-### Input
+#### Input
 
 - Model HRLF dari tahap sebelumnya
 - Kitab-kitab Usul al-Fiqh
 - Set instruksi dan contoh penerapan Usul al-Fiqh
 
-### Pekerjaan
+#### Pekerjaan
 
 - AI Engineer:
   - Mengembangkan dataset instruksi berbasis Usul al-Fiqh
@@ -331,30 +337,30 @@ Mengintegrasikan prinsip-prinsip Usul al-Fiqh (metodologi hukum Islam) ke dalam 
   - Menyusun instruksi dan contoh penerapan Usul al-Fiqh
   - Memvalidasi output model dari perspektif metodologi hukum Islam
 
-### Output
+#### Output
 
 - Model dengan pemahaman metodologi hukum Islam
 - Dataset instruksi Usul al-Fiqh
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Kemampuan penalaran fiqh (diukur melalui studi kasus)
 - Konsistensi dengan prinsip Usul al-Fiqh (validasi ahli)
 - Peningkatan akurasi dalam derivasi hukum Islam
 - Kemampuan model untuk menjelaskan proses penalaran
 
-## 8. Transfer Learning dengan Model Spesifik Islami
+### 8. Transfer Learning dengan Model Spesifik Islami
 
-### Deskripsi
+#### Deskripsi
 
 Mengaplikasikan pengetahuan yang diperoleh ke domain Islam yang lebih spesifik seperti tafsir, hadits, atau fiqh tertentu.
 
-### Input
+#### Input
 
 - Model instruksi dari tahap sebelumnya
 - Dataset domain spesifik (misalnya, koleksi tafsir atau kompendium hadits)
 
-### Pekerjaan
+#### Pekerjaan
 
 - AI Engineer:
   - Melakukan fine-tuning model untuk domain spesifik
@@ -363,31 +369,31 @@ Mengaplikasikan pengetahuan yang diperoleh ke domain Islam yang lebih spesifik s
   - Menyediakan dataset spesifik dan kriteria evaluasi
   - Memvalidasi output model dalam konteks domain spesifik
 
-### Output
+#### Output
 
 - Suite model yang adaptif untuk berbagai konteks Islam
 - Laporan performa untuk setiap domain spesifik
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Performa pada tugas-tugas domain spesifik (misalnya, akurasi klasifikasi hadits)
 - Fleksibilitas adaptasi (waktu yang dibutuhkan untuk adaptasi ke domain baru)
 - Retensi pengetahuan umum sambil mengkhususkan diri
 - Evaluasi ahli untuk setiap domain spesifik
 
-## 9. Penyusunan Graf Pengetahuan
+### 9. Penyusunan Graf Pengetahuan
 
-### Deskripsi
+#### Deskripsi
 
 Membangun representasi terstruktur pengetahuan Islam dalam bentuk graf untuk meningkatkan kemampuan penalaran model.
 
-### Input
+#### Input
 
 - Ontologi Islam dari tahap 5
 - Corpus Islam yang telah diproses
 - Model AL ILLM terbaru
 
-### Pekerjaan
+#### Pekerjaan
 
 - Knowledge Engineer:
   - Mengekstrak entitas dan relasi dari corpus menggunakan NLP
@@ -397,31 +403,31 @@ Membangun representasi terstruktur pengetahuan Islam dalam bentuk graf untuk men
   - Memvalidasi akurasi dan kelengkapan graf pengetahuan
   - Memberikan insight untuk memperkaya struktur graf
 
-### Output
+#### Output
 
 - Graf pengetahuan Islam yang komprehensif
 - API untuk query graf pengetahuan
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Kompleksitas graf (jumlah node dan edge)
 - Kedalaman pengetahuan (level hierarki dalam graf)
 - Kemampuan menjawab pertanyaan kompleks menggunakan graf
 - Kecepatan dan akurasi query terhadap graf
 
-## 10. Knowledge Distillation dari Literatur Klasik
+### 10. Knowledge Distillation dari Literatur Klasik
 
-### Deskripsi
+#### Deskripsi
 
 Mengekstrak dan mengintegrasikan pengetahuan mendalam dari literatur Islam klasik ke dalam model.
 
-### Input
+#### Input
 
 - Literatur Islam klasik (misalnya, karya-karya Ibn Taymiyyah, Al-Ghazali)
 - Model AL ILLM terbaru
 - Teknik knowledge distillation
 
-### Pekerjaan
+#### Pekerjaan
 
 - AI Engineer:
   - Mengimplementasikan teknik knowledge distillation
@@ -430,62 +436,62 @@ Mengekstrak dan mengintegrasikan pengetahuan mendalam dari literatur Islam klasi
   - Memilih dan mengontekstualisasikan literatur klasik
   - Memastikan akurasi transfer pengetahuan historis
 
-### Output
+#### Output
 
 - Model yang diperkaya dengan pengetahuan klasik
 - Corpus pengetahuan terdistilasi dari literatur klasik
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Akurasi kutipan dan referensi ke teks klasik
 - Pemahaman konteks historis dalam output model
 - Peningkatan performa pada tugas-tugas yang memerlukan pengetahuan klasik
 - Evaluasi ahli tentang kedalaman pengetahuan yang ditransfer
 
-## 11. Few-shot Learning & Meta-learning
+### 11. Few-shot Learning & Meta-learning
 
-### Deskripsi
+#### Deskripsi
 
 Meningkatkan kemampuan adaptasi model untuk belajar dari contoh terbatas dan menerapkan pengetahuan ke situasi baru.
 
-### Input
+#### Input
 
 - Model distilasi dari tahap sebelumnya
 - Dataset kecil dan bervariasi untuk few-shot learning
 - Teknik meta-learning terbaru
 
-### Pekerjaan
+#### Pekerjaan
 
 - AI Engineer:
   - Mengimplementasikan algoritma few-shot learning
   - Melatih model dalam paradigma meta-learning
   - Menguji adaptabilitas model pada tugas-tugas baru
 
-### Output
+#### Output
 
 - Model yang mampu belajar cepat dari contoh terbatas
 - Suite tes untuk evaluasi kemampuan few-shot dan meta-learning
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Performa pada tugas baru dengan data terbatas (misalnya, 5-shot accuracy)
 - Kecepatan adaptasi ke domain baru
 - Generalisasi lintas tugas yang berbeda
 - Stabilitas performa setelah adaptasi
 
-## 12. Regularisasi dan Penanganan Bias
+### 12. Regularisasi dan Penanganan Bias
 
-### Deskripsi
+#### Deskripsi
 
 Mengurangi bias dalam model dan meningkatkan kemampuan generalisasi untuk memastikan keadilan dan inklusivitas.
 
-### Input
+#### Input
 
 - Model meta-learning dari tahap sebelumnya
 - Dataset untuk pengujian bias
 - Teknik regularisasi dan de-biasing terbaru
 
-### Pekerjaan
+#### Pekerjaan
 
 - AI Engineer:
   - Menerapkan teknik regularisasi seperti dropout atau weight decay
@@ -494,31 +500,31 @@ Mengurangi bias dalam model dan meningkatkan kemampuan generalisasi untuk memast
   - Mengidentifikasi potensi bias dalam output model
   - Memberikan rekomendasi untuk praktik AI yang adil dan inklusif
 
-### Output
+#### Output
 
 - Model yang lebih adil dan kurang bias
 - Laporan analisis bias dan strategi mitigasi
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Pengurangan bias terukur pada benchmark standar
 - Konsistensi output lintas berbagai demografi
 - Peningkatan generalisasi pada dataset out-of-distribution
 - Evaluasi etis oleh panel ahli
 
-## 13. Model Ensemble & Data Augmentation
+### 13. Model Ensemble & Data Augmentation
 
-### Deskripsi
+#### Deskripsi
 
 Menggabungkan berbagai varian model dan memperkaya dataset untuk meningkatkan robustness dan akurasi.
 
-### Input
+#### Input
 
 - Multiple model variants dari tahap-tahap sebelumnya
 - Teknik augmentasi data
 - Dataset asli dan augmented
 
-### Pekerjaan
+#### Pekerjaan
 
 - AI Engineer:
   - Mengimplementasikan teknik ensemble (bagging, boosting, stacking)
@@ -528,32 +534,32 @@ Menggabungkan berbagai varian model dan memperkaya dataset untuk meningkatkan ro
   - Merancang dan menerapkan strategi augmentasi data yang sesuai dengan domain Islam
   - Memvalidasi kualitas data yang diaugmentasi
 
-### Output
+#### Output
 
 - Ensemble model AL ILLM
 - Dataset yang diperkaya melalui augmentasi
 - Sistem voting atau aggregasi untuk output ensemble
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Peningkatan akurasi overall dibandingkan model individual (target: >5% peningkatan)
 - Robustness terhadap variasi input (diukur melalui konsistensi output)
 - Diversity dalam ensemble (diukur melalui disagreement antar model)
 - Kualitas data augmentasi (dinilai oleh ahli domain)
 
-## 14. Model Interpretability & Ethical Frameworks
+### 14. Model Interpretability & Ethical Frameworks
 
-### Deskripsi
+#### Deskripsi
 
 Meningkatkan transparansi model dan memastikan kepatuhan terhadap prinsip etika Islam.
 
-### Input
+#### Input
 
 - Ensemble model dari tahap sebelumnya
 - Prinsip AI etis berdasarkan ajaran Islam
 - Teknik interpretability AI terkini
 
-### Pekerjaan
+#### Pekerjaan
 
 - AI Engineer:
   - Mengimplementasikan teknik interpretability seperti SHAP atau LIME
@@ -562,32 +568,32 @@ Meningkatkan transparansi model dan memastikan kepatuhan terhadap prinsip etika 
   - Merumuskan framework etika AI berbasis Islam
   - Mengevaluasi output model berdasarkan prinsip etika Islam
 
-### Output
+#### Output
 
 - Model AL ILLM yang dapat dijelaskan (interpretable)
 - Framework etika AI Islam
 - Laporan audit etika untuk model
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Tingkat kejelasan penjelasan model (dinilai oleh panel ahli)
 - Kepatuhan terhadap prinsip etika Islam (100% kepatuhan pada kriteria yang ditetapkan)
 - Kemampuan untuk mendeteksi dan menjelaskan potensi bias atau kesalahan
 - Adopsi framework etika oleh komunitas AI Islam
 
-## 15. Multi-modal Learning
+### 15. Multi-modal Learning
 
-### Deskripsi
+#### Deskripsi
 
 Mengintegrasikan kemampuan pemahaman teks, suara, dan gambar untuk menciptakan model AI Islam yang lebih komprehensif.
 
-### Input
+#### Input
 
 - Model AL ILLM terbaik dari tahap sebelumnya
 - Dataset multi-modal Islam (teks, audio Quran, kaligrafi, arsitektur masjid)
 - Arsitektur multi-modal learning terkini
 
-### Pekerjaan
+#### Pekerjaan
 
 - AI Engineer:
   - Mengadaptasi model untuk input multi-modal
@@ -596,31 +602,31 @@ Mengintegrasikan kemampuan pemahaman teks, suara, dan gambar untuk menciptakan m
   - Menyiapkan dan mengkurasi dataset multi-modal
   - Memastikan integrasi yang efektif antar modalitas
 
-### Output
+#### Output
 
 - Model AL ILLM multi-modal
 - Benchmark untuk evaluasi performa multi-modal dalam konteks Islam
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Akurasi dalam tugas-tugas multi-modal (e.g., mencocokkan ayat dengan kaligrafi)
 - Kemampuan transfer learning antar modalitas
 - Kualitas generasi konten multi-modal (e.g., deskripsi gambar masjid)
 - Evaluasi ahli tentang pemahaman konteks visual dan auditori Islam
 
-## 16. Evaluasi & Pengujian
+### 16. Evaluasi & Pengujian
 
-### Deskripsi
+#### Deskripsi
 
 Menguji model secara komprehensif untuk memastikan kinerja, keakuratan, dan keandalan dalam berbagai skenario.
 
-### Input
+#### Input
 
 - Model AL ILLM final (multi-modal, etis, dan dapat diinterpretasi)
 - Suite tes komprehensif mencakup berbagai aspek pengetahuan dan penalaran Islam
 - Benchmark Islam yang telah ditetapkan
 
-### Pekerjaan
+#### Pekerjaan
 
 - AI Engineer:
   - Merancang dan menjalankan suite tes otomatis
@@ -629,32 +635,32 @@ Menguji model secara komprehensif untuk memastikan kinerja, keakuratan, dan kean
   - Menyusun skenario pengujian yang mencakup nuansa dan kompleksitas Islam
   - Mengevaluasi output model dari perspektif keahlian Islam
 
-### Output
+#### Output
 
 - Laporan evaluasi menyeluruh
 - Analisis performa model pada berbagai domain dan tugas
 - Daftar kekuatan dan kelemahan model yang teridentifikasi
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Skor pada benchmark Islam (target: state-of-the-art pada semua benchmark)
 - Tingkat kepuasan ulama dan pengguna (target: >90% approval rate)
 - Performa pada edge cases dan skenario sulit
 - Konsistensi dan keandalan output dalam penggunaan jangka panjang
 
-## 17. Crowdsourcing untuk Validasi
+### 17. Crowdsourcing untuk Validasi
 
-### Deskripsi
+#### Deskripsi
 
 Melibatkan komunitas Muslim global dalam proses validasi dan penyempurnaan model.
 
-### Input
+#### Input
 
 - Model AL ILLM yang telah dievaluasi
 - Platform crowdsourcing yang aman dan inklusif
 - Panduan partisipasi untuk komunitas
 
-### Pekerjaan
+#### Pekerjaan
 
 - Community Manager:
   - Merancang kampanye crowdsourcing yang menarik dan inklusif
@@ -663,32 +669,32 @@ Melibatkan komunitas Muslim global dalam proses validasi dan penyempurnaan model
   - Mengintegrasikan mekanisme feedback ke dalam pipeline pengembangan model
   - Menganalisis dan menerapkan insight dari crowdsourcing
 
-### Output
+#### Output
 
 - Dataset feedback komunitas skala besar
 - Laporan analisis sentimen dan persepsi komunitas
 - Rekomendasi perbaikan berdasarkan input komunitas
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Jumlah partisipan (target: >100,000 kontributor global)
 - Diversity partisipan (mencakup berbagai mazhab, wilayah, dan latar belakang)
 - Tingkat persetujuan komunitas terhadap output model (target: >85%)
 - Kualitas dan actionability feedback yang diterima
 
-## 18. LLM Islami Teroptimasi
+### 18. LLM Islami Teroptimasi
 
-### Deskripsi
+#### Deskripsi
 
 Finalisasi model berdasarkan semua input, validasi, dan optimasi yang telah dilakukan.
 
-### Input
+#### Input
 
 - Semua feedback dan hasil optimasi dari tahap-tahap sebelumnya
 - Resources komputasi untuk pelatihan final
 - Kriteria performa dan etika yang telah ditetapkan
 
-### Pekerjaan
+#### Pekerjaan
 
 - AI Engineer:
   - Mengintegrasikan semua perbaikan dan optimasi ke dalam model final
@@ -697,32 +703,32 @@ Finalisasi model berdasarkan semua input, validasi, dan optimasi yang telah dila
   - Melakukan review final terhadap kapabilitas dan output model
   - Memberikan "seal of approval" dari perspektif Islam
 
-### Output
+#### Output
 
 - Model AL ILLM final yang siap untuk deployment
 - Dokumentasi komprehensif model, termasuk kemampuan dan batasan
 - Rekomendasi untuk penggunaan dan pengembangan lebih lanjut
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Performa overall pada tugas-tugas Islam (harus melampaui semua benchmark sebelumnya)
 - Tingkat adopsi oleh komunitas akademik dan praktisi Islam
 - Kepatuhan 100% terhadap standar etika yang ditetapkan
 - Stabilitas dan konsistensi performa dalam berbagai skenario penggunaan
 
-## 19. Deployment & Continuous Learning
+### 19. Deployment & Continuous Learning
 
-### Deskripsi
+#### Deskripsi
 
 Mengimplementasikan model ke dalam produksi dan memastikan pembelajaran berkelanjutan dari interaksi pengguna.
 
-### Input
+#### Input
 
 - Model AL ILLM final
 - Infrastruktur deployment (cloud, on-premise, atau hybrid)
 - Sistem monitoring dan feedback loop
 
-### Pekerjaan
+#### Pekerjaan
 
 - DevOps Engineer:
   - Menyiapkan infrastruktur untuk deployment skala besar
@@ -731,13 +737,13 @@ Mengimplementasikan model ke dalam produksi dan memastikan pembelajaran berkelan
   - Mengembangkan mekanisme untuk continuous learning
   - Melakukan update dan perbaikan model secara berkala
 
-### Output
+#### Output
 
 - Sistem AL ILLM yang beroperasi dan dapat diakses publik
 - Dashboard monitoring performa real-time
 - Mekanisme untuk update model secara reguler
 
-### Indikator Capaian
+#### Indikator Capaian
 
 - Uptime sistem (target: 99.99% availability)
 - Latency respons (target: <500ms untuk query standar)
