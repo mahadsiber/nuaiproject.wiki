@@ -17,3 +17,5 @@
 * [Daftar Tools (2M)](https://github.com/mahadsiber/nuaiproject/wiki/%23-Daftar-Rinci-Tools-untuk-Proyek-AL-ILLM-(2-M))
 
 * [Daftar Rincian Kerja](https://github.com/mahadsiber/nuaiproject/wiki/Draf-Rincian-Kerja-per-Fase)
+
+* [Draf Tabel Anggaran (masih miskalkulasi!)](https://github.com/mahadsiber/nuaiproject/wiki/Draf-Rincian-Anggaran-(15-bulan-%E2%80%90-2-M))
