@@ -11,3 +11,7 @@
 * [04 Proyek AL ILLM Prototipe - 6 bulan ‐ 2M](https://github.com/mahadsiber/nuaiproject/wiki/04-Proyek-AL-ILLM:-Rencana-Prototipe-6-Bulan-%E2%80%90-IDR-2-M)
 
 * [05 Proyek AL ILLM: Proof of Concept ‐ 3 bulan - 300jt](https://github.com/mahadsiber/nuaiproject/wiki/05-Proyek-AL-ILLM:-Rencana-Proof-of-Concept-%E2%80%90-IDR-300-Jt)
+
+### Tambahan
+
+* [Daftar Tools (2M)](https://github.com/mahadsiber/nuaiproject/wiki/%23-Daftar-Rinci-Tools-untuk-Proyek-AL-ILLM-(2-M))
