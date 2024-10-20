@@ -1,4 +1,4 @@
-# Tahapan Pengembangan AL ILLM (Artificial Intelligence Islamic Large Language Model)
+# Tahapan Pengembangan AL ILLM (Authorized Intelligence Islamic Large Language Model)
 
 ## Diagram
 
