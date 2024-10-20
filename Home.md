@@ -15,3 +15,5 @@
 ### Tambahan
 
 * [Daftar Tools (2M)](https://github.com/mahadsiber/nuaiproject/wiki/%23-Daftar-Rinci-Tools-untuk-Proyek-AL-ILLM-(2-M))
+
+* [Daftar Rincian Kerja](https://github.com/mahadsiber/nuaiproject/wiki/Draf-Rincian-Kerja-per-Fase)
